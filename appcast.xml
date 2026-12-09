@@ -3,13 +3,13 @@
   <channel>
     <title>Glossa</title>
     <item>
-      <title>Glossa 1.6</title>
-      <pubDate>Wed, 09 Dec 2026 20:07:45 +0000</pubDate>
-      <sparkle:version>1.6</sparkle:version>
-      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <title>Glossa 1.6.1</title>
+      <pubDate>Wed, 09 Dec 2026 20:24:04 +0000</pubDate>
+      <sparkle:version>1.6.1</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>插画和发音改为单独下载，App 从约 790 MB 减到 30 MB；第一次打开会在后台下载约 750 MB 的插画和发音</description>
-      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.6/Glossa-1.6.zip" type="application/octet-stream" sparkle:edSignature="mHPvj+VVzRz3A0SdmqgvUfMSizPLw3ycST5fp3sgzTGsArtmdfsDCs/uGZgfZjYY2LLpW/zwrs79LRn9FKToBw==" length="9637812" />
+      <description>关于窗口显示文章数据和插画、发音的版本；下载插画和发音时窗口底部显示进度；「检查更新…」同时检查文章数据和插画、发音</description>
+      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.6.1/Glossa-1.6.1.zip" type="application/octet-stream" sparkle:edSignature="F77JCIEzlzJv5gydR+mP5USZiFU/Hx6DhpygwY2i20HI4+BiFgvFDe/Pb5N6ammVESxkxL8qBBvBHIO8fzqUAA==" length="9661228" />
     </item>
   </channel>
 </rss>
