@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Glossa</title>
+    <item>
+      <title>Glossa 1.5.1</title>
+      <pubDate>Wed, 09 Dec 2026 19:50:30 +0000</pubDate>
+      <sparkle:version>1.5.1</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>试接 Sparkle 自动更新的测试版本</description>
+      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.5.1/Glossa-1.5.1.zip" type="application/octet-stream" sparkle:edSignature="w28DoQcQ/nY2ND5pT6BKIBN2LKkNwm94tP6HViNhKuEdJBC0xKVOUpx8hMb3ftMD05PwFr01OyHSReVqOqa+Ag==" length="763143354" />
+    </item>
+  </channel>
+</rss>
