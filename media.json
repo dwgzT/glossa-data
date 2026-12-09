@@ -1,0 +1,16 @@
+{
+  "packs": [
+    {
+      "name": "media-20261209.1-img",
+      "url": "https://github.com/dwgzT/glossa-data/releases/download/media-20261209.1/media-20261209.1-img.zip",
+      "sha256": "b13382b3a00d4756bf0084171e5b33e7ed89a4e22394ef86679bea3c7b050395",
+      "size": 604386378
+    },
+    {
+      "name": "media-20261209.1-audio",
+      "url": "https://github.com/dwgzT/glossa-data/releases/download/media-20261209.1/media-20261209.1-audio.zip",
+      "sha256": "75f10ffa3ceb4c51d033b3ac0bc8ad2dc97b75992c8cce6cc06f36e2fb4473f7",
+      "size": 144550460
+    }
+  ]
+}
