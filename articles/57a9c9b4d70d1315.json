@@ -1,0 +1,1056 @@
+{
+  "file" : "022 The case for mixed-ability classes.txt",
+  "key" : "57a9c9b4d70d1315",
+  "phrases" : {
+    "date" : "2026-12-11T18:02:30Z",
+    "list" : [
+      {
+        "p" : [
+          "case||cased,cases,casing for"
+        ],
+        "w" : "the case for something",
+        "zh" : "支持某事的理由"
+      },
+      {
+        "p" : [
+          "mixed||mix,mixes,mixing ability||abilities class||classed,classes,classing"
+        ],
+        "w" : "mixed-ability class",
+        "zh" : "混合能力班"
+      },
+      {
+        "p" : [
+          "extract||extracted,extracting,extracts from"
+        ],
+        "w" : "an extract from something",
+        "zh" : "从某作品中选出的片段"
+      },
+      {
+        "p" : [
+          "no fear||feared,fearing,fears shakespeare"
+        ],
+        "w" : "No Fear Shakespeare",
+        "zh" : "《莎士比亚轻松读》"
+      },
+      {
+        "p" : [
+          "literacy||literacies demand||demanded,demanding,demands"
+        ],
+        "w" : "literacy demand",
+        "zh" : "读写要求"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was beyond"
+        ],
+        "w" : "be beyond someone",
+        "zh" : "超出某人的能力"
+      },
+      {
+        "p" : [
+          "plot||plots,plotted,plotting summary||summaries"
+        ],
+        "w" : "plot summary",
+        "zh" : "情节概要"
+      },
+      {
+        "p" : [
+          "character||charactered,charactering,characters development||developments"
+        ],
+        "w" : "character development",
+        "zh" : "人物塑造"
+      },
+      {
+        "p" : [
+          "textual evidence||evidenced,evidences,evidencing"
+        ],
+        "w" : "textual evidence",
+        "zh" : "文本证据"
+      },
+      {
+        "p" : [
+          "passionate engagement||engagements"
+        ],
+        "w" : "passionate engagement",
+        "zh" : "热情投入"
+      },
+      {
+        "p" : [
+          "literacy||literacies support||supported,supporting,supports"
+        ],
+        "w" : "literacy support",
+        "zh" : "读写辅导"
+      },
+      {
+        "p" : [
+          "depend||depended,depending,depends on"
+        ],
+        "w" : "depend on something",
+        "zh" : "取决于某事"
+      },
+      {
+        "p" : [
+          "at a macro||macros level||levelled,levelling,levels"
+        ],
+        "w" : "at a macro level",
+        "zh" : "在宏观层面"
+      },
+      {
+        "p" : [
+          "academically selective||selectives school||schooled,schooling,schools"
+        ],
+        "w" : "academically selective school",
+        "zh" : "按学业成绩择优招生的学校"
+      },
+      {
+        "p" : [
+          "comprehensive||comprehensives school||schooled,schooling,schools"
+        ],
+        "w" : "comprehensive school",
+        "zh" : "非选拔性的综合中学"
+      },
+      {
+        "p" : [
+          "by way||ways of analogy||analogies"
+        ],
+        "w" : "by way of analogy",
+        "zh" : "借助类比"
+      },
+      {
+        "p" : [
+          "take||taken,takes,taking,took the lead||leading,leads,led"
+        ],
+        "w" : "take the lead",
+        "zh" : "领头"
+      },
+      {
+        "p" : [
+          "set||sets,setting a brisk||brisking pace||paced,paces,pacing"
+        ],
+        "w" : "set a brisk pace",
+        "zh" : "定下快节奏"
+      },
+      {
+        "p" : [
+          "keep||keeping,keeps,kept up||upped,upping,ups"
+        ],
+        "w" : "keep up",
+        "zh" : "跟上"
+      },
+      {
+        "p" : [
+          "what 's worse"
+        ],
+        "w" : "what's worse",
+        "zh" : "更糟的是"
+      },
+      {
+        "p" : [
+          "burn||burned,burning,burns,burnt … out||outed,outing,outs"
+        ],
+        "w" : "burn someone out",
+        "zh" : "使某人精疲力竭"
+      },
+      {
+        "p" : [
+          "mount||mounted,mounting,mounts qomolangma"
+        ],
+        "w" : "Mount Qomolangma",
+        "zh" : "珠穆朗玛峰"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was suited|suit|suit,suiting,suits to"
+        ],
+        "w" : "be suited to something",
+        "zh" : "适合某事"
+      },
+      {
+        "p" : [
+          "pedagogical paradigm||paradigms"
+        ],
+        "w" : "pedagogical paradigm",
+        "zh" : "教学范式"
+      },
+      {
+        "p" : [
+          "emerge||emerged,emerges,emerging out||outed,outing,outs of"
+        ],
+        "w" : "emerge out of something",
+        "zh" : "由某事物产生"
+      },
+      {
+        "p" : [
+          "zone||zoned,zones,zoning of proximal development||developments"
+        ],
+        "w" : "zone of proximal development",
+        "zh" : "最近发展区"
+      },
+      {
+        "p" : [
+          "worked|work|work,working,works example||examples"
+        ],
+        "w" : "worked example",
+        "zh" : "附带解题过程的例题"
+      },
+      {
+        "p" : [
+          "it follows|follow|follow,followed,following that"
+        ],
+        "w" : "it follows that something is true",
+        "zh" : "由此可推知某事"
+      },
+      {
+        "p" : [
+          "regardless of"
+        ],
+        "w" : "regardless of something",
+        "zh" : "不论某事物如何"
+      },
+      {
+        "p" : [
+          "empirical||empiricals evidence||evidenced,evidences,evidencing"
+        ],
+        "w" : "empirical evidence",
+        "zh" : "实证证据"
+      },
+      {
+        "p" : [
+          "result||resulted,resulting,results in"
+        ],
+        "w" : "result in something",
+        "zh" : "导致某事"
+      },
+      {
+        "p" : [
+          "effect||effected,effecting,effects on"
+        ],
+        "w" : "an effect on something",
+        "zh" : "对某事物的影响"
+      },
+      {
+        "p" : [
+          "learning|learn|learn,learned,learns outcome||outcomes"
+        ],
+        "w" : "learning outcome",
+        "zh" : "学习成果"
+      },
+      {
+        "p" : [
+          "what is|be|be,been,being,was more"
+        ],
+        "w" : "what is more",
+        "zh" : "此外"
+      },
+      {
+        "p" : [
+          "assign||assigned,assigning,assigns … to"
+        ],
+        "w" : "assign someone to something",
+        "zh" : "把某人分配到某组"
+      },
+      {
+        "p" : [
+          "tend||tended,tending,tends to"
+        ],
+        "w" : "tend to do something",
+        "zh" : "往往会做某事"
+      },
+      {
+        "p" : [
+          "socioeconomic||socioeconomics class||classed,classes,classing"
+        ],
+        "w" : "socioeconomic class",
+        "zh" : "社会经济阶层"
+      },
+      {
+        "p" : [
+          "social divide||divided,divides,dividing"
+        ],
+        "w" : "social divide",
+        "zh" : "社会分化"
+      },
+      {
+        "p" : [
+          "student||students achievement||achievements"
+        ],
+        "w" : "student achievement",
+        "zh" : "学生学业成绩"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was capable of"
+        ],
+        "w" : "be capable of something",
+        "zh" : "能够做到某事"
+      },
+      {
+        "p" : [
+          "peer||peered,peering,peers to peer||peered,peering,peers learning|learn|learn,learned,learns"
+        ],
+        "w" : "peer-to-peer learning",
+        "zh" : "同伴互学"
+      },
+      {
+        "p" : [
+          "more knowledgeable other||others"
+        ],
+        "w" : "more-knowledgeable other",
+        "zh" : "更有知识的他者"
+      },
+      {
+        "p" : [
+          "knowledge||knowledges construction||constructions"
+        ],
+        "w" : "knowledge construction",
+        "zh" : "知识建构"
+      },
+      {
+        "p" : [
+          "operate||operated,operates,operating with"
+        ],
+        "w" : "operate with something",
+        "zh" : "使用某种工具"
+      },
+      {
+        "p" : [
+          "cognitive structure||structured,structures,structuring"
+        ],
+        "w" : "cognitive structure",
+        "zh" : "认知结构"
+      },
+      {
+        "p" : [
+          "pass||passed,passes,passing … on"
+        ],
+        "w" : "pass something on",
+        "zh" : "传授某事物"
+      },
+      {
+        "p" : [
+          "collaborative learning"
+        ],
+        "w" : "collaborative learning",
+        "zh" : "合作学习"
+      },
+      {
+        "p" : [
+          "meet||meeting,meets,met … needs|need|need,needed,needing"
+        ],
+        "w" : "meet someone's needs",
+        "zh" : "满足某人的需求"
+      },
+      {
+        "p" : [
+          "not to mention||mentioned,mentioning,mentions"
+        ],
+        "w" : "not to mention something",
+        "zh" : "更不用说某事"
+      },
+      {
+        "p" : [
+          "social skills|skill|skill"
+        ],
+        "w" : "social skills",
+        "zh" : "社交技能"
+      },
+      {
+        "p" : [
+          "more than ever"
+        ],
+        "w" : "more than ever",
+        "zh" : "胜过以往任何时候"
+      },
+      {
+        "p" : [
+          "at the expense||expenses of"
+        ],
+        "w" : "at the expense of someone or something",
+        "zh" : "以牺牲某人或某事物为代价"
+      },
+      {
+        "p" : [
+          "bright star||starred,starring,stars"
+        ],
+        "w" : "bright star",
+        "zh" : "杰出者"
+      },
+      {
+        "p" : [
+          "go||goes,going,gone,went on a hike||hiked,hikes,hiking"
+        ],
+        "w" : "go on a hike",
+        "zh" : "去徒步旅行"
+      },
+      {
+        "p" : [
+          "report||reported,reporting,reports back||backed,backing,backs"
+        ],
+        "w" : "report back",
+        "zh" : "回报情况"
+      },
+      {
+        "p" : [
+          "make||made,makes,making it"
+        ],
+        "w" : "make it",
+        "zh" : "成功做到"
+      },
+      {
+        "p" : [
+          "picture this scene"
+        ],
+        "w" : "picture this scene",
+        "zh" : "想象一下这个场景"
+      },
+      {
+        "p" : [
+          "live a life of"
+        ],
+        "w" : "live a life of something",
+        "zh" : "过着……的生活"
+      },
+      {
+        "p" : [
+          "go well"
+        ],
+        "w" : "go well",
+        "zh" : "取得巨大成功"
+      },
+      {
+        "p" : [
+          "be for"
+        ],
+        "w" : "be for someone or something",
+        "zh" : "在于某人或某事物"
+      },
+      {
+        "p" : [
+          "suffer at the demands|demand of"
+        ],
+        "w" : "suffer at the demands of something",
+        "zh" : "因某事而受苦"
+      },
+      {
+        "p" : [
+          "and so on"
+        ],
+        "w" : "and so on",
+        "zh" : "等等"
+      },
+      {
+        "p" : [
+          "goes|go unrecognised"
+        ],
+        "w" : "something goes unrecognised",
+        "zh" : "某事物没有得到应有的认可"
+      },
+      {
+        "p" : [
+          "think of"
+        ],
+        "w" : "think of something",
+        "zh" : "想到某事"
+      }
+    ],
+    "model" : "gpt-6.1-terra",
+    "prompt" : "phrases-2"
+  },
+  "words" : {
+    "date" : "2026-12-11T18:03:15Z",
+    "lexicon" : "42fe87869cfa",
+    "model" : "gpt-6.1-terra",
+    "prompt" : "words-2",
+    "senses" : [
+      {
+        "d" : "above",
+        "n" : 1,
+        "w" : "above",
+        "zh" : "在上方；在上文"
+      },
+      {
+        "d" : "accept",
+        "n" : 1,
+        "w" : "accept",
+        "zh" : "承认；认可"
+      },
+      {
+        "d" : "all",
+        "n" : 1,
+        "w" : "all",
+        "zh" : "所有的；整个的"
+      },
+      {
+        "d" : "all",
+        "n" : 2,
+        "w" : "all",
+        "zh" : "所有的；整个的"
+      },
+      {
+        "d" : "another",
+        "n" : 2,
+        "w" : "another",
+        "zh" : "另一个；再一个"
+      },
+      {
+        "d" : "appear",
+        "n" : 1,
+        "w" : "appears",
+        "zh" : "似乎；显得"
+      },
+      {
+        "d" : "ask",
+        "n" : 1,
+        "w" : "ask",
+        "zh" : "请求；要求"
+      },
+      {
+        "d" : "th2/157",
+        "n" : 1,
+        "w" : "attainment",
+        "zh" : "成就；达到的水平"
+      },
+      {
+        "d" : "better",
+        "n" : 2,
+        "w" : "better",
+        "zh" : "更好的；更合适的"
+      },
+      {
+        "d" : "between",
+        "n" : 3,
+        "w" : "between",
+        "zh" : "涉及双方或多方；由…共享"
+      },
+      {
+        "d" : "bear",
+        "g" : "使厌烦",
+        "n" : 1,
+        "w" : "bore"
+      },
+      {
+        "d" : "bright",
+        "n" : 1,
+        "w" : "brightest",
+        "zh" : "聪明的；机灵的"
+      },
+      {
+        "d" : "bright",
+        "n" : 2,
+        "w" : "brightest",
+        "zh" : "聪明的；机灵的"
+      },
+      {
+        "d" : "bunch",
+        "n" : 1,
+        "w" : "bunch",
+        "zh" : "一群；一帮"
+      },
+      {
+        "d" : "certain",
+        "n" : 1,
+        "w" : "certain",
+        "zh" : "某个；某些"
+      },
+      {
+        "d" : "certain",
+        "n" : 2,
+        "w" : "certain",
+        "zh" : "某个；某些"
+      },
+      {
+        "d" : "challenge",
+        "g" : "有挑战性的",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "challenging"
+      },
+      {
+        "d" : "character",
+        "n" : 1,
+        "w" : "characters",
+        "zh" : "角色；人物"
+      },
+      {
+        "d" : "th2/350",
+        "g" : "集体",
+        "n" : 1,
+        "w" : "collective"
+      },
+      {
+        "d" : "diagnose",
+        "g" : "评定",
+        "n" : 1,
+        "w" : "diagnosed"
+      },
+      {
+        "d" : "diagnose",
+        "g" : "评估确定",
+        "n" : 2,
+        "w" : "diagnosed"
+      },
+      {
+        "d" : "either",
+        "n" : 1,
+        "w" : "either",
+        "zh" : "也不"
+      },
+      {
+        "d" : "emerge",
+        "n" : 1,
+        "w" : "emerged",
+        "zh" : "逐渐形成；崭露头角"
+      },
+      {
+        "d" : "english",
+        "n" : 1,
+        "w" : "english",
+        "zh" : "英语的；英格兰的"
+      },
+      {
+        "d" : "enough",
+        "n" : 1,
+        "w" : "enough",
+        "zh" : "足够地"
+      },
+      {
+        "d" : "environment",
+        "n" : 1,
+        "w" : "environment",
+        "zh" : "生活或工作环境"
+      },
+      {
+        "d" : "environment",
+        "n" : 2,
+        "w" : "environment",
+        "zh" : "生活或工作环境"
+      },
+      {
+        "d" : "every",
+        "n" : 2,
+        "w" : "every",
+        "zh" : "每隔；每逢"
+      },
+      {
+        "d" : "expense",
+        "n" : 1,
+        "w" : "expense",
+        "zh" : "代价；损害"
+      },
+      {
+        "d" : "find",
+        "n" : 1,
+        "w" : "find",
+        "zh" : "觉得；认为"
+      },
+      {
+        "d" : "friendly",
+        "g" : "适合的",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "friendly"
+      },
+      {
+        "d" : "gap",
+        "n" : 1,
+        "w" : "gap",
+        "zh" : "差距；分歧"
+      },
+      {
+        "d" : "gap",
+        "n" : 2,
+        "w" : "gap",
+        "zh" : "差距；分歧"
+      },
+      {
+        "d" : "get",
+        "n" : 2,
+        "w" : "get",
+        "zh" : "变得"
+      },
+      {
+        "d" : "get",
+        "n" : 3,
+        "p" : true,
+        "w" : "get"
+      },
+      {
+        "d" : "high",
+        "n" : 1,
+        "w" : "higher",
+        "zh" : "大量的；高水平的"
+      },
+      {
+        "d" : "high",
+        "n" : 2,
+        "w" : "higher",
+        "zh" : "大量的；高水平的"
+      },
+      {
+        "d" : "honestly",
+        "n" : 1,
+        "w" : "honestly",
+        "zh" : "说实话；确实"
+      },
+      {
+        "d" : "just",
+        "n" : 1,
+        "w" : "just",
+        "zh" : "刚刚；正好"
+      },
+      {
+        "d" : "just",
+        "n" : 3,
+        "w" : "just",
+        "zh" : "刚刚；正好"
+      },
+      {
+        "d" : "just",
+        "n" : 4,
+        "w" : "just",
+        "zh" : "刚刚；正好"
+      },
+      {
+        "d" : "late",
+        "g" : "最新的",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "latest"
+      },
+      {
+        "d" : "like",
+        "n" : 1,
+        "w" : "like",
+        "zh" : "像；与……相似"
+      },
+      {
+        "d" : "th3/3639",
+        "n" : 1,
+        "w" : "lookouts",
+        "zh" : "瞭望员；放哨者"
+      },
+      {
+        "d" : "lose",
+        "n" : 1,
+        "w" : "lost",
+        "zh" : "失去；减少"
+      },
+      {
+        "d" : "lovely",
+        "n" : 1,
+        "w" : "lovely",
+        "zh" : "令人愉快的；友善的"
+      },
+      {
+        "d" : "many",
+        "n" : 1,
+        "w" : "many",
+        "zh" : "许多；许多人或物"
+      },
+      {
+        "d" : "most",
+        "n" : 1,
+        "w" : "most",
+        "zh" : "大多数；最大部分"
+      },
+      {
+        "d" : "most",
+        "n" : 2,
+        "w" : "most",
+        "zh" : "最；非常"
+      },
+      {
+        "d" : "myself",
+        "n" : 1,
+        "w" : "myself",
+        "zh" : "我亲自；我本人"
+      },
+      {
+        "d" : "th2/1385",
+        "n" : 2,
+        "w" : "no",
+        "zh" : "没有；无"
+      },
+      {
+        "d" : "note",
+        "g" : "指出",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "notes"
+      },
+      {
+        "d" : "old",
+        "n" : 1,
+        "w" : "olds",
+        "zh" : "……岁的；有……年历史的"
+      },
+      {
+        "d" : "one",
+        "n" : 1,
+        "w" : "one",
+        "zh" : "一个；某个事物"
+      },
+      {
+        "d" : "one",
+        "n" : 1,
+        "w" : "ones",
+        "zh" : "一个；某个事物"
+      },
+      {
+        "d" : "one",
+        "n" : 2,
+        "w" : "ones",
+        "zh" : "一个；某个事物"
+      },
+      {
+        "d" : "th2/1415",
+        "g" : "结果却",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "only"
+      },
+      {
+        "d" : "original",
+        "n" : 1,
+        "w" : "original",
+        "zh" : "原件；原作"
+      },
+      {
+        "d" : "other",
+        "n" : 1,
+        "w" : "others",
+        "zh" : "另外的人或事物"
+      },
+      {
+        "d" : "over",
+        "n" : 1,
+        "p" : true,
+        "w" : "over"
+      },
+      {
+        "d" : "practice",
+        "n" : 1,
+        "w" : "practice",
+        "zh" : "惯例；做法"
+      },
+      {
+        "d" : "practice",
+        "n" : 2,
+        "w" : "practice",
+        "zh" : "惯例；做法"
+      },
+      {
+        "d" : "representation",
+        "g" : "所占比例",
+        "n" : 1,
+        "w" : "representation"
+      },
+      {
+        "d" : "rest",
+        "n" : 1,
+        "w" : "rest",
+        "zh" : "其余部分；其他人"
+      },
+      {
+        "d" : "th3/4143",
+        "n" : 1,
+        "w" : "scaffolding",
+        "zh" : "学习中的阶段性支持"
+      },
+      {
+        "d" : "simply",
+        "n" : 1,
+        "w" : "simply",
+        "zh" : "简直；实在"
+      },
+      {
+        "d" : "social",
+        "n" : 2,
+        "w" : "social",
+        "zh" : "社交的；交际的"
+      },
+      {
+        "d" : "some",
+        "n" : 1,
+        "w" : "some",
+        "zh" : "一些人；一些事物"
+      },
+      {
+        "d" : "stay",
+        "n" : 1,
+        "w" : "stay",
+        "zh" : "保持某种状态"
+      },
+      {
+        "d" : "step",
+        "n" : 1,
+        "w" : "steps",
+        "zh" : "步骤；措施"
+      },
+      {
+        "d" : "stream",
+        "g" : "能力分班",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "stream"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 2,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 3,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 4,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 5,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "stream",
+        "g" : "按能力分班",
+        "n" : 6,
+        "r" : "C1",
+        "w" : "streaming"
+      },
+      {
+        "d" : "such",
+        "n" : 1,
+        "w" : "such",
+        "zh" : "如此的；这么的"
+      },
+      {
+        "d" : "suffer",
+        "n" : 2,
+        "w" : "suffer",
+        "zh" : "遭受；受损"
+      },
+      {
+        "d" : "suggest",
+        "n" : 1,
+        "w" : "suggest",
+        "zh" : "表明；暗示"
+      },
+      {
+        "d" : "summit",
+        "g" : "登上顶峰",
+        "n" : 1,
+        "w" : "summit"
+      },
+      {
+        "d" : "support",
+        "g" : "证实；佐证",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "support"
+      },
+      {
+        "d" : "th2/2096",
+        "n" : 1,
+        "w" : "themselves",
+        "zh" : "亲自；他们本人"
+      },
+      {
+        "d" : "th2/2097",
+        "n" : 1,
+        "w" : "then",
+        "zh" : "然后；接着"
+      },
+      {
+        "d" : "today",
+        "n" : 1,
+        "w" : "today",
+        "zh" : "今天；现今"
+      },
+      {
+        "d" : "tool",
+        "n" : 1,
+        "w" : "tools",
+        "zh" : "手段；辅助工具"
+      },
+      {
+        "d" : "tool",
+        "n" : 2,
+        "w" : "tools",
+        "zh" : "手段；辅助工具"
+      },
+      {
+        "d" : "tracking",
+        "g" : "按能力分班",
+        "n" : 1,
+        "w" : "tracking"
+      },
+      {
+        "d" : "tracking",
+        "g" : "按能力分班",
+        "n" : 2,
+        "w" : "tracking"
+      },
+      {
+        "d" : "translation",
+        "n" : 1,
+        "w" : "translation",
+        "zh" : "译文；译本"
+      },
+      {
+        "d" : "until",
+        "n" : 1,
+        "w" : "until",
+        "zh" : "直到……时"
+      },
+      {
+        "d" : "th2/914",
+        "n" : 1,
+        "w" : "went",
+        "zh" : "进展；进行"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 1,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 2,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "th2/2311",
+        "n" : 1,
+        "w" : "work",
+        "zh" : "运转；起作用"
+      },
+      {
+        "d" : "yourself",
+        "n" : 1,
+        "w" : "yourself",
+        "zh" : "你亲自；你本人"
+      }
+    ]
+  }
+}
