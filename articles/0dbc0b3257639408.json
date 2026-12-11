@@ -6,73 +6,262 @@
     "list" : [
       {
         "p" : [
-          "at a premium"
+          "political unit||units"
         ],
-        "w" : "at a premium",
-        "zh" : "稀缺而珍贵"
+        "w" : "political unit",
+        "zh" : "政治实体"
       },
       {
         "p" : [
-          "point to"
+          "masonry||masonries structure||structured,structures,structuring"
+        ],
+        "w" : "masonry structure",
+        "zh" : "砌体建筑"
+      },
+      {
+        "p" : [
+          "arable land||landed,landing,lands"
+        ],
+        "w" : "arable land",
+        "zh" : "可耕地"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was at a premium||premiums"
+        ],
+        "w" : "be at a premium",
+        "zh" : "十分稀缺"
+      },
+      {
+        "p" : [
+          "four tier||tiers settlement||settlements hierarchy||hierarchies"
+        ],
+        "w" : "four-tier settlement hierarchy",
+        "zh" : "四级聚落体系"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was based|base|base,bases,basing on"
+        ],
+        "w" : "be based on something",
+        "zh" : "以……为依据"
+      },
+      {
+        "p" : [
+          "poor condition||conditioned,conditioning,conditions"
+        ],
+        "w" : "poor condition",
+        "zh" : "状况不佳"
+      },
+      {
+        "p" : [
+          "point||pointed,pointing,points to"
         ],
         "w" : "point to something",
         "zh" : "表明某事"
       },
       {
         "p" : [
-          "bring … about"
+          "mixed farming"
         ],
-        "w" : "bring something about",
-        "zh" : "导致某事发生"
+        "w" : "mixed farming",
+        "zh" : "种养兼营的农业"
       },
       {
         "p" : [
-          "add impetus to"
+          "inorganic||inorganics wealth"
+        ],
+        "w" : "inorganic wealth",
+        "zh" : "由无机材料制成的财物"
+      },
+      {
+        "p" : [
+          "lie||lain,lay,lies,lying in"
+        ],
+        "w" : "lie in something",
+        "zh" : "在于某事物"
+      },
+      {
+        "p" : [
+          "stone||stoned,stones,stoning axe||axed,axeing,axes"
+        ],
+        "w" : "stone axe",
+        "zh" : "石斧"
+      },
+      {
+        "p" : [
+          "bring||bringing,brings,brought about"
+        ],
+        "w" : "bring about something",
+        "zh" : "导致某事"
+      },
+      {
+        "p" : [
+          "add||added,adding,adds impetus to"
         ],
         "w" : "add impetus to something",
-        "zh" : "推动某事的发展"
+        "zh" : "给某事增添动力"
       },
       {
         "p" : [
-          "play a key role in"
+          "south of"
+        ],
+        "w" : "south of somewhere",
+        "zh" : "在某地以南"
+      },
+      {
+        "p" : [
+          "sahara desert||deserted,deserting,deserts"
+        ],
+        "w" : "sahara desert",
+        "zh" : "撒哈拉沙漠"
+      },
+      {
+        "p" : [
+          "precious metal||metaled,metaling,metals"
+        ],
+        "w" : "precious metal",
+        "zh" : "贵金属"
+      },
+      {
+        "p" : [
+          "play||played,playing,plays a key||keyed,keying,keys role||roles in"
         ],
         "w" : "play a key role in something",
-        "zh" : "在某事中起关键作用"
+        "zh" : "在某事中发挥关键作用"
       },
       {
         "p" : [
-          "be coupled|couple with"
+          "mediterranean world||worlds"
         ],
-        "w" : "be coupled with something",
-        "zh" : "与某事物结合"
+        "w" : "mediterranean world",
+        "zh" : "地中海地区"
       },
       {
         "p" : [
-          "within the bounds|bound of"
+          "prestige object||objected,objecting,objects"
+        ],
+        "w" : "prestige object",
+        "zh" : "彰显身份的器物"
+      },
+      {
+        "p" : [
+          "coupled|couple|couple,couples,coupling with"
+        ],
+        "w" : "coupled with something",
+        "zh" : "加上某事物"
+      },
+      {
+        "p" : [
+          "trade||traded,trades,trading in"
+        ],
+        "w" : "trade in something",
+        "zh" : "某物的贸易"
+      },
+      {
+        "p" : [
+          "subsistence farming"
+        ],
+        "w" : "subsistence farming",
+        "zh" : "自给农业"
+      },
+      {
+        "p" : [
+          "settlement||settlements cluster||clustered,clustering,clusters"
+        ],
+        "w" : "settlement cluster",
+        "zh" : "聚落群"
+      },
+      {
+        "p" : [
+          "within the bounds|bound|bound,bounded,bounding of"
         ],
         "w" : "within the bounds of something",
-        "zh" : "在某范围之内"
+        "zh" : "在某事物的范围内"
       },
       {
         "p" : [
-          "be in evidence"
+          "middle||middled,middles,middling niger river||rivers"
+        ],
+        "w" : "Middle Niger River",
+        "zh" : "尼日尔河中游"
+      },
+      {
+        "p" : [
+          "trade||traded,trades,trading web||webbed,webbing,webs"
+        ],
+        "w" : "trade web",
+        "zh" : "贸易网络"
+      },
+      {
+        "p" : [
+          "long||longed,longing,longs before"
+        ],
+        "w" : "long before something",
+        "zh" : "远早于某事"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was in evidence||evidenced,evidences,evidencing"
         ],
         "w" : "be in evidence",
-        "zh" : "明显存在"
+        "zh" : "可明显看出"
       },
       {
         "p" : [
-          "take place"
+          "craft||crafted,crafting,crafts specialization||specializations"
+        ],
+        "w" : "craft specialization",
+        "zh" : "手工业专业化"
+      },
+      {
+        "p" : [
+          "center||centered,centering,centers on"
+        ],
+        "w" : "center on something",
+        "zh" : "以某事物为中心"
+      },
+      {
+        "p" : [
+          "urban status"
+        ],
+        "w" : "urban status",
+        "zh" : "城市地位"
+      },
+      {
+        "p" : [
+          "successor||successors state||stated,states,stating"
+        ],
+        "w" : "successor state",
+        "zh" : "继承国"
+      },
+      {
+        "p" : [
+          "take||taken,takes,taking,took place||placed,places,placing"
         ],
         "w" : "take place",
         "zh" : "发生"
       },
       {
         "p" : [
-          "hint at"
+          "hint||hinted,hinting,hints at"
         ],
         "w" : "hint at something",
         "zh" : "暗示某事"
+      },
+      {
+        "p" : [
+          "political organization||organizations"
+        ],
+        "w" : "political organization",
+        "zh" : "政治组织形式"
+      },
+      {
+        "p" : [
+          "brass||brassed,brasses casting|cast|cast,casts"
+        ],
+        "w" : "brass casting",
+        "zh" : "黄铜铸件"
       }
     ],
     "model" : "gpt-6.1-terra",
