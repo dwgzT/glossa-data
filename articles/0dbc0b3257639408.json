@@ -1,0 +1,517 @@
+{
+  "file" : "000 Political units in the history of West Africa.txt",
+  "key" : "0dbc0b3257639408",
+  "phrases" : {
+    "date" : "2026-12-11T17:36:32Z",
+    "list" : [
+      {
+        "p" : [
+          "at a premium"
+        ],
+        "w" : "at a premium",
+        "zh" : "稀缺而珍贵"
+      },
+      {
+        "p" : [
+          "point to"
+        ],
+        "w" : "point to something",
+        "zh" : "表明某事"
+      },
+      {
+        "p" : [
+          "bring … about"
+        ],
+        "w" : "bring something about",
+        "zh" : "导致某事发生"
+      },
+      {
+        "p" : [
+          "add impetus to"
+        ],
+        "w" : "add impetus to something",
+        "zh" : "推动某事的发展"
+      },
+      {
+        "p" : [
+          "play a key role in"
+        ],
+        "w" : "play a key role in something",
+        "zh" : "在某事中起关键作用"
+      },
+      {
+        "p" : [
+          "be coupled|couple with"
+        ],
+        "w" : "be coupled with something",
+        "zh" : "与某事物结合"
+      },
+      {
+        "p" : [
+          "within the bounds|bound of"
+        ],
+        "w" : "within the bounds of something",
+        "zh" : "在某范围之内"
+      },
+      {
+        "p" : [
+          "be in evidence"
+        ],
+        "w" : "be in evidence",
+        "zh" : "明显存在"
+      },
+      {
+        "p" : [
+          "take place"
+        ],
+        "w" : "take place",
+        "zh" : "发生"
+      },
+      {
+        "p" : [
+          "hint at"
+        ],
+        "w" : "hint at something",
+        "zh" : "暗示某事"
+      }
+    ],
+    "model" : "gpt-6.1-terra",
+    "prompt" : "phrases-1"
+  },
+  "words" : {
+    "date" : "2026-12-11T17:37:10Z",
+    "lexicon" : "42fe87869cfa",
+    "model" : "gpt-6.1-terra",
+    "prompt" : "words-2",
+    "senses" : [
+      {
+        "d" : "accomplish",
+        "g" : "技艺精湛的",
+        "n" : 1,
+        "w" : "accomplished"
+      },
+      {
+        "d" : "african",
+        "n" : 2,
+        "w" : "african",
+        "zh" : "非洲的；非洲人的"
+      },
+      {
+        "d" : "appear",
+        "n" : 1,
+        "w" : "appear",
+        "zh" : "似乎；显得"
+      },
+      {
+        "d" : "area",
+        "n" : 1,
+        "w" : "area",
+        "zh" : "面积"
+      },
+      {
+        "d" : "around",
+        "n" : 1,
+        "w" : "around",
+        "zh" : "大约；左右"
+      },
+      {
+        "d" : "around",
+        "n" : 2,
+        "w" : "around",
+        "zh" : "大约；左右"
+      },
+      {
+        "d" : "around",
+        "n" : 3,
+        "w" : "around",
+        "zh" : "大约；左右"
+      },
+      {
+        "d" : "around",
+        "n" : 4,
+        "w" : "around",
+        "zh" : "大约；左右"
+      },
+      {
+        "d" : "before",
+        "n" : 1,
+        "w" : "before",
+        "zh" : "在……以前"
+      },
+      {
+        "d" : "good",
+        "g" : "最充分地",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "best"
+      },
+      {
+        "d" : "between",
+        "n" : 1,
+        "w" : "between",
+        "zh" : "涉及双方或多方；由…共享"
+      },
+      {
+        "d" : "between",
+        "n" : 2,
+        "w" : "between",
+        "zh" : "涉及双方或多方；由…共享"
+      },
+      {
+        "d" : "both",
+        "n" : 4,
+        "w" : "both",
+        "zh" : "两者；双方"
+      },
+      {
+        "d" : "burial",
+        "g" : "墓葬",
+        "n" : 1,
+        "w" : "burial"
+      },
+      {
+        "d" : "th3/2926",
+        "n" : 1,
+        "w" : "castings",
+        "zh" : "铸件"
+      },
+      {
+        "d" : "centre",
+        "n" : 1,
+        "w" : "centers",
+        "zh" : "活动中心；服务机构"
+      },
+      {
+        "d" : "centre",
+        "n" : 2,
+        "w" : "centers",
+        "zh" : "活动中心；服务机构"
+      },
+      {
+        "d" : "centre",
+        "n" : 3,
+        "w" : "centers",
+        "zh" : "活动中心；服务机构"
+      },
+      {
+        "d" : "dry",
+        "n" : 1,
+        "w" : "drying",
+        "zh" : "使变干；变干"
+      },
+      {
+        "d" : "early",
+        "n" : 1,
+        "w" : "earlier",
+        "zh" : "早期的；较早的"
+      },
+      {
+        "d" : "early",
+        "n" : 1,
+        "w" : "early",
+        "zh" : "早期的；较早的"
+      },
+      {
+        "d" : "earth",
+        "n" : 1,
+        "w" : "earth",
+        "zh" : "泥土；土壤"
+      },
+      {
+        "d" : "evolution",
+        "n" : 1,
+        "w" : "evolution",
+        "zh" : "演变；逐步发展"
+      },
+      {
+        "d" : "evolution",
+        "n" : 2,
+        "w" : "evolution",
+        "zh" : "演变；逐步发展"
+      },
+      {
+        "d" : "excavate",
+        "n" : 1,
+        "w" : "excavated",
+        "zh" : "发掘古迹或遗物"
+      },
+      {
+        "d" : "excavate",
+        "n" : 2,
+        "w" : "excavated",
+        "zh" : "发掘古迹或遗物"
+      },
+      {
+        "d" : "excavate",
+        "n" : 3,
+        "w" : "excavated",
+        "zh" : "发掘古迹或遗物"
+      },
+      {
+        "d" : "far",
+        "g" : "进一步的",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "further"
+      },
+      {
+        "d" : "growth",
+        "n" : 1,
+        "w" : "growth",
+        "zh" : "生长；成长；发展"
+      },
+      {
+        "d" : "heart",
+        "n" : 1,
+        "w" : "heart",
+        "zh" : "核心；中心"
+      },
+      {
+        "d" : "hold",
+        "n" : 1,
+        "w" : "holding",
+        "zh" : "容纳；装得下"
+      },
+      {
+        "d" : "lay",
+        "n" : 1,
+        "p" : true,
+        "w" : "lay"
+      },
+      {
+        "d" : "lay",
+        "g" : "位于",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "lay"
+      },
+      {
+        "d" : "lie",
+        "g" : "位于",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "lie"
+      },
+      {
+        "d" : "like",
+        "n" : 1,
+        "w" : "like",
+        "zh" : "像；与……相似"
+      },
+      {
+        "d" : "little",
+        "n" : 1,
+        "w" : "little",
+        "zh" : "很少的；几乎没有的"
+      },
+      {
+        "d" : "long",
+        "n" : 1,
+        "w" : "long",
+        "zh" : "长的；长时间的"
+      },
+      {
+        "d" : "long",
+        "n" : 2,
+        "w" : "long",
+        "zh" : "长时间地；很久"
+      },
+      {
+        "d" : "most",
+        "n" : 1,
+        "w" : "most",
+        "zh" : "最；非常"
+      },
+      {
+        "d" : "obscure",
+        "n" : 1,
+        "w" : "obscured",
+        "zh" : "遮蔽；使模糊"
+      },
+      {
+        "d" : "occupation",
+        "n" : 1,
+        "w" : "occupation",
+        "zh" : "居住；使用"
+      },
+      {
+        "d" : "organization",
+        "g" : "组织结构",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "organization"
+      },
+      {
+        "d" : "outside",
+        "n" : 1,
+        "w" : "outside",
+        "zh" : "在…外；超出…范围"
+      },
+      {
+        "d" : "place",
+        "g" : "将其视为",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "placed"
+      },
+      {
+        "d" : "poor",
+        "n" : 1,
+        "w" : "poor",
+        "zh" : "差的；不足的"
+      },
+      {
+        "d" : "practical",
+        "n" : 1,
+        "w" : "practical",
+        "zh" : "实用的；可行的"
+      },
+      {
+        "d" : "th2/1576",
+        "n" : 1,
+        "w" : "premium",
+        "zh" : "溢价；额外费用"
+      },
+      {
+        "d" : "presence",
+        "n" : 1,
+        "w" : "presence",
+        "zh" : "存在"
+      },
+      {
+        "d" : "rest",
+        "g" : "坐落于",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "rest"
+      },
+      {
+        "d" : "th2/1854",
+        "n" : 1,
+        "w" : "sedentary",
+        "zh" : "定居的；不迁徙的"
+      },
+      {
+        "d" : "settlement",
+        "n" : 1,
+        "w" : "settlement",
+        "zh" : "定居点；聚居地"
+      },
+      {
+        "d" : "settlement",
+        "n" : 2,
+        "w" : "settlement",
+        "zh" : "定居点；聚居地"
+      },
+      {
+        "d" : "settlement",
+        "n" : 3,
+        "w" : "settlement",
+        "zh" : "定居点；聚居地"
+      },
+      {
+        "d" : "settlement",
+        "n" : 2,
+        "w" : "settlements",
+        "zh" : "定居点；聚居地"
+      },
+      {
+        "d" : "settlement",
+        "n" : 3,
+        "w" : "settlements",
+        "zh" : "定居点；聚居地"
+      },
+      {
+        "d" : "some",
+        "n" : 1,
+        "w" : "some",
+        "zh" : "一些人；一些事物"
+      },
+      {
+        "d" : "south",
+        "n" : 1,
+        "w" : "south",
+        "zh" : "向南；在南方"
+      },
+      {
+        "d" : "state",
+        "n" : 1,
+        "w" : "state",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "state",
+        "n" : 2,
+        "w" : "state",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "state",
+        "n" : 1,
+        "w" : "states",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "structure",
+        "n" : 1,
+        "w" : "structures",
+        "zh" : "建筑物；构筑物"
+      },
+      {
+        "d" : "th3/4319",
+        "g" : "规模可观的",
+        "n" : 1,
+        "w" : "substantive"
+      },
+      {
+        "d" : "successor",
+        "n" : 1,
+        "w" : "successor",
+        "zh" : "后继事物；替代产品"
+      },
+      {
+        "d" : "such",
+        "n" : 1,
+        "p" : true,
+        "w" : "such"
+      },
+      {
+        "d" : "term",
+        "n" : 1,
+        "w" : "term",
+        "zh" : "期限；任期"
+      },
+      {
+        "d" : "web",
+        "n" : 1,
+        "w" : "webs",
+        "zh" : "复杂网络；错综关系"
+      },
+      {
+        "d" : "th2/2286",
+        "n" : 1,
+        "w" : "where",
+        "zh" : "在……的地方"
+      },
+      {
+        "d" : "world",
+        "g" : "地区社会",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "world"
+      },
+      {
+        "d" : "write",
+        "n" : 1,
+        "w" : "write",
+        "zh" : "创作；写作"
+      },
+      {
+        "d" : "yet",
+        "n" : 2,
+        "w" : "yet",
+        "zh" : "然而；可是"
+      }
+    ]
+  }
+}
