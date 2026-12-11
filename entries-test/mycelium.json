@@ -1,0 +1,41 @@
+{
+  "ant" : [
+
+  ],
+  "cefr" : "C1",
+  "col" : [
+    "fungal mycelium｜真菌菌丝体",
+    "mycelium network｜菌丝体网络",
+    "underground mycelium｜地下菌丝体"
+  ],
+  "ex" : [
+    {
+      "en" : "White mycelium spread across the damp log in our garden.",
+      "zh" : "白色菌丝体在我们花园的潮湿木头上蔓延。"
+    },
+    {
+      "en" : "Forest mycelium helps break down dead matter and return nutrients to the soil.",
+      "zh" : "森林中的菌丝体有助于分解死亡的有机物，并将养分归还土壤。"
+    }
+  ],
+  "fam" : [
+
+  ],
+  "flag" : "",
+  "scene" : "A cutaway forest floor reveals a mushroom connected to a web of fine white threads spreading through dark soil.",
+  "senses" : [
+    {
+      "en" : "the mass of fine threads that forms the body of a fungus",
+      "pos" : "n.",
+      "zh" : "菌丝体"
+    }
+  ],
+  "syn" : [
+
+  ],
+  "tip" : "指真菌菌丝构成的整体，常生长在土壤中。",
+  "topic" : "science",
+  "uk" : "/maɪˈsiːliəm/",
+  "us" : "/maɪˈsiːliəm/",
+  "w" : "mycelium"
+}
