@@ -1,0 +1,820 @@
+{
+  "file" : "002 How tennis rackets have changed.txt",
+  "key" : "cf06d828457effee",
+  "phrases" : {
+    "date" : "2026-12-12T08:22:51Z",
+    "list" : [
+      {
+        "p" : [
+          "tennis racket||rackets"
+        ],
+        "w" : "tennis racket",
+        "zh" : "网球拍"
+      },
+      {
+        "p" : [
+          "rank||ranked,ranking,ranks as"
+        ],
+        "w" : "rank as something",
+        "zh" : "排名为某一名次"
+      },
+      {
+        "p" : [
+          "world||worlds number||numbered,numbering,numbers,numbs one||ones"
+        ],
+        "w" : "world number one",
+        "zh" : "世界排名第一的选手"
+      },
+      {
+        "p" : [
+          "by any standard||standards"
+        ],
+        "w" : "by any standard",
+        "zh" : "按任何标准衡量"
+      },
+      {
+        "p" : [
+          "compete||competed,competes,competing against"
+        ],
+        "w" : "compete against someone",
+        "zh" : "与某人较量"
+      },
+      {
+        "p" : [
+          "likes|like|like,liked,liking of"
+        ],
+        "w" : "the likes of",
+        "zh" : "诸如……之类的人"
+      },
+      {
+        "p" : [
+          "to name||named,names,naming just a few"
+        ],
+        "w" : "to name just a few",
+        "zh" : "仅举几例"
+      },
+      {
+        "p" : [
+          "regard||regarded,regarding,regards … as"
+        ],
+        "w" : "regard someone or something as something",
+        "zh" : "把某人或某事物视为……"
+      },
+      {
+        "p" : [
+          "account||accounted,accounting,accounts for"
+        ],
+        "w" : "account for something",
+        "zh" : "解释某事的成因"
+      },
+      {
+        "p" : [
+          "coaching|coach|coach,coached,coaches team||teamed,teaming,teams"
+        ],
+        "w" : "coaching team",
+        "zh" : "教练团队"
+      },
+      {
+        "p" : [
+          "have||had,has,having an impact||impacted,impacting,impacts on"
+        ],
+        "w" : "have an impact on something",
+        "zh" : "对某事物产生影响"
+      },
+      {
+        "p" : [
+          "playing|play|play,played,plays style||styled,styles,styling"
+        ],
+        "w" : "playing style",
+        "zh" : "打法"
+      },
+      {
+        "p" : [
+          "pass||passed,passes,passing unnoticed"
+        ],
+        "w" : "pass unnoticed",
+        "zh" : "未引起注意"
+      },
+      {
+        "p" : [
+          "consist||consisted,consisting,consists of"
+        ],
+        "w" : "consist of something",
+        "zh" : "由某些事物组成"
+      },
+      {
+        "p" : [
+          "natural string||stringing,strings,strung"
+        ],
+        "w" : "natural string",
+        "zh" : "天然拍线"
+      },
+      {
+        "p" : [
+          "switch||switched,switches,switching to"
+        ],
+        "w" : "switch to something",
+        "zh" : "改用某物"
+      },
+      {
+        "p" : [
+          "synthetic||synthetics string||stringing,strings,strung"
+        ],
+        "w" : "synthetic string",
+        "zh" : "合成拍线"
+      },
+      {
+        "p" : [
+          "look||looked,looking,looks to"
+        ],
+        "w" : "look to do something",
+        "zh" : "打算做某事"
+      },
+      {
+        "p" : [
+          "touring|tour|tour,toured,tours professional||professionals"
+        ],
+        "w" : "touring professional",
+        "zh" : "参加巡回赛的职业选手"
+      },
+      {
+        "p" : [
+          "customise||customised,customises,customising … to … needs|need|need,needed,needing"
+        ],
+        "w" : "customise something to someone's needs",
+        "zh" : "按某人的需求定制某物"
+      },
+      {
+        "p" : [
+          "racket||rackets stringer||stringers"
+        ],
+        "w" : "racket stringer",
+        "zh" : "球拍穿线师"
+      },
+      {
+        "p" : [
+          "take||taken,takes,taking,took … for example||examples"
+        ],
+        "w" : "take someone or something for example",
+        "zh" : "以某人或某事物为例"
+      },
+      {
+        "p" : [
+          "go||goes,going,gone,went through"
+        ],
+        "w" : "go through something",
+        "zh" : "经历某个过程"
+      },
+      {
+        "p" : [
+          "experiment||experimented,experimenting,experiments with"
+        ],
+        "w" : "experiment with something",
+        "zh" : "试验某物"
+      },
+      {
+        "p" : [
+          "string||stringing,strings,strung pattern||patterned,patterning,patterns"
+        ],
+        "w" : "string pattern",
+        "zh" : "拍线排列方式"
+      },
+      {
+        "p" : [
+          "as a result||resulted,resulting,results"
+        ],
+        "w" : "as a result",
+        "zh" : "因此"
+      },
+      {
+        "p" : [
+          "competitive advantage||advantaged,advantages,advantaging"
+        ],
+        "w" : "competitive advantage",
+        "zh" : "竞争优势"
+      },
+      {
+        "p" : [
+          "date||dated,dates,dating back||backed,backing,backs to"
+        ],
+        "w" : "date back to something",
+        "zh" : "追溯到某个时间"
+      },
+      {
+        "p" : [
+          "spaghetti strung||string,stringing,strings racket||rackets"
+        ],
+        "w" : "spaghetti-strung racket",
+        "zh" : "意大利面式穿线球拍"
+      },
+      {
+        "p" : [
+          "string||stringing,strings,strung bed||bedded,bedding,beds"
+        ],
+        "w" : "string bed",
+        "zh" : "球拍线床"
+      },
+      {
+        "p" : [
+          "equal||equalled,equalling,equals in significance||significances to"
+        ],
+        "w" : "equal in significance to something",
+        "zh" : "与某事物同等重要"
+      },
+      {
+        "p" : [
+          "divide||divided,divides,dividing … into"
+        ],
+        "w" : "divide something into something",
+        "zh" : "把某物分成若干部分"
+      },
+      {
+        "p" : [
+          "depend||depended,depending,depends on"
+        ],
+        "w" : "depend on something",
+        "zh" : "视某事而定"
+      },
+      {
+        "p" : [
+          "court||courted,courting,courts surface||surfaced,surfaces,surfacing"
+        ],
+        "w" : "court surface",
+        "zh" : "球场地面"
+      },
+      {
+        "p" : [
+          "climatic conditions|condition|condition,conditioned,conditioning"
+        ],
+        "w" : "climatic conditions",
+        "zh" : "气候条件"
+      },
+      {
+        "p" : [
+          "at the time||timed,times,timing"
+        ],
+        "w" : "at the time",
+        "zh" : "当时"
+      },
+      {
+        "p" : [
+          "natural gut||guts,gutted,gutting"
+        ],
+        "w" : "natural gut",
+        "zh" : "天然肠线"
+      },
+      {
+        "p" : [
+          "combine||combined,combines,combining … with"
+        ],
+        "w" : "combine something with something",
+        "zh" : "把某物与另一种物质混合"
+      },
+      {
+        "p" : [
+          "even||evened,evening,evens so"
+        ],
+        "w" : "even so",
+        "zh" : "即便如此"
+      },
+      {
+        "p" : [
+          "hybrid||hybrids set||sets,setting up||upped,upping,ups"
+        ],
+        "w" : "hybrid set-up",
+        "zh" : "混合穿线配置"
+      },
+      {
+        "p" : [
+          "perfect||perfected,perfecting,perfects fit||fits,fitted,fitting for"
+        ],
+        "w" : "a perfect fit for something",
+        "zh" : "与某事物十分契合"
+      },
+      {
+        "p" : [
+          "tend||tended,tending,tends to"
+        ],
+        "w" : "tend to do something",
+        "zh" : "往往会做某事"
+      },
+      {
+        "p" : [
+          "battle||battled,battles,battling it out||outed,outing,outs"
+        ],
+        "w" : "battle it out",
+        "zh" : "一决胜负"
+      },
+      {
+        "p" : [
+          "back||backed,backing,backs of the court||courted,courting,courts"
+        ],
+        "w" : "back of the court",
+        "zh" : "球场底线一带"
+      },
+      {
+        "p" : [
+          "come||came,comes,coming to the net||nets,netted,netting"
+        ],
+        "w" : "come to the net",
+        "zh" : "上网"
+      },
+      {
+        "p" : [
+          "in a sense||sensed,senses,sensing"
+        ],
+        "w" : "in a sense",
+        "zh" : "从某种意义上说"
+      },
+      {
+        "p" : [
+          "go||goes,going,gone,went beyond"
+        ],
+        "w" : "go beyond something",
+        "zh" : "超出某个范围"
+      },
+      {
+        "p" : [
+          "serving|serve|serve,served,serves power||powered,powering,powers"
+        ],
+        "w" : "serving power",
+        "zh" : "发球力量"
+      },
+      {
+        "p" : [
+          "attribute||attributed,attributes,attributing … to"
+        ],
+        "w" : "attribute something to something",
+        "zh" : "把某事归因于另一事物"
+      },
+      {
+        "p" : [
+          "lead||leading,leads,led weight||weighted,weighting,weights"
+        ],
+        "w" : "lead weight",
+        "zh" : "铅制配重块"
+      },
+      {
+        "p" : [
+          "mould||moulded,moulding,moulds … onto||ontos"
+        ],
+        "w" : "mould something onto something",
+        "zh" : "将某物模压固定在另一物体上"
+      },
+      {
+        "p" : [
+          "more or less"
+        ],
+        "w" : "more or less",
+        "zh" : "或多或少；大体上"
+      },
+      {
+        "p" : [
+          "line between … and"
+        ],
+        "w" : "the line between something and something",
+        "zh" : "两事物之间的界限"
+      },
+      {
+        "p" : [
+          "by far"
+        ],
+        "w" : "by far",
+        "zh" : "……得多"
+      }
+    ],
+    "model" : "gpt-6.1-terra",
+    "prompt" : "phrases-2"
+  },
+  "words" : {
+    "date" : "2026-12-12T08:23:33Z",
+    "lexicon" : "42fe87869cfa",
+    "model" : "gpt-6.1-terra",
+    "prompt" : "words-2",
+    "senses" : [
+      {
+        "d" : "addition",
+        "n" : 1,
+        "w" : "addition",
+        "zh" : "新增事物"
+      },
+      {
+        "d" : "all",
+        "n" : 1,
+        "w" : "all",
+        "zh" : "所有的；整个的"
+      },
+      {
+        "d" : "another",
+        "n" : 2,
+        "w" : "another",
+        "zh" : "另一个；再一个"
+      },
+      {
+        "d" : "base",
+        "g" : "以英国为基地",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "based"
+      },
+      {
+        "d" : "call",
+        "n" : 1,
+        "p" : true,
+        "w" : "called"
+      },
+      {
+        "d" : "consider",
+        "n" : 1,
+        "w" : "considered",
+        "zh" : "认为；视为"
+      },
+      {
+        "d" : "cross",
+        "g" : "球拍横弦",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "crosses"
+      },
+      {
+        "d" : "cross",
+        "g" : "球拍横弦",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "crosses"
+      },
+      {
+        "d" : "cross",
+        "g" : "横线",
+        "n" : 3,
+        "r" : "B2",
+        "w" : "crosses"
+      },
+      {
+        "d" : "day",
+        "n" : 1,
+        "w" : "days",
+        "zh" : "时期；年代"
+      },
+      {
+        "d" : "development",
+        "n" : 1,
+        "w" : "development",
+        "zh" : "开发；研制"
+      },
+      {
+        "d" : "development",
+        "n" : 2,
+        "w" : "development",
+        "zh" : "开发；研制"
+      },
+      {
+        "d" : "development",
+        "n" : 1,
+        "w" : "developments",
+        "zh" : "新进展；新情况"
+      },
+      {
+        "d" : "enter",
+        "n" : 1,
+        "w" : "entered",
+        "zh" : "参加；加入"
+      },
+      {
+        "d" : "example",
+        "n" : 2,
+        "p" : true,
+        "w" : "example"
+      },
+      {
+        "d" : "far",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "far",
+        "zh" : "很；大大地"
+      },
+      {
+        "d" : "few",
+        "n" : 2,
+        "w" : "few",
+        "zh" : "很少的人或事物"
+      },
+      {
+        "d" : "former",
+        "n" : 2,
+        "w" : "former",
+        "zh" : "前者的"
+      },
+      {
+        "d" : "far",
+        "g" : "进一步的",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "further"
+      },
+      {
+        "d" : "game",
+        "g" : "竞技水平",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "games"
+      },
+      {
+        "d" : "great",
+        "n" : 1,
+        "w" : "greater",
+        "zh" : "巨大的；程度很高的"
+      },
+      {
+        "d" : "great",
+        "n" : 2,
+        "w" : "greater",
+        "zh" : "巨大的；程度很高的"
+      },
+      {
+        "d" : "grip",
+        "g" : "握把胶皮",
+        "n" : 1,
+        "w" : "grips"
+      },
+      {
+        "d" : "th2/1173",
+        "n" : 1,
+        "w" : "itself",
+        "zh" : "它本身"
+      },
+      {
+        "d" : "latter",
+        "n" : 1,
+        "w" : "latter",
+        "zh" : "后者"
+      },
+      {
+        "d" : "like",
+        "n" : 1,
+        "w" : "like",
+        "zh" : "像；与……相似"
+      },
+      {
+        "d" : "lose",
+        "n" : 1,
+        "w" : "losing",
+        "zh" : "输掉；失败"
+      },
+      {
+        "d" : "make",
+        "n" : 1,
+        "w" : "made",
+        "zh" : "使；迫使"
+      },
+      {
+        "d" : "make",
+        "n" : 2,
+        "w" : "made",
+        "zh" : "制作；制造"
+      },
+      {
+        "d" : "main",
+        "g" : "球拍竖弦",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "mains"
+      },
+      {
+        "d" : "main",
+        "g" : "球拍竖弦",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "mains"
+      },
+      {
+        "d" : "main",
+        "g" : "竖线",
+        "n" : 3,
+        "r" : "B2",
+        "w" : "mains"
+      },
+      {
+        "d" : "model",
+        "g" : "型号",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "model"
+      },
+      {
+        "d" : "more",
+        "n" : 4,
+        "w" : "more",
+        "zh" : "更多的；额外的"
+      },
+      {
+        "d" : "much",
+        "n" : 2,
+        "w" : "much",
+        "zh" : "很多；大量"
+      },
+      {
+        "d" : "number",
+        "n" : 3,
+        "p" : true,
+        "w" : "number"
+      },
+      {
+        "d" : "one",
+        "n" : 7,
+        "p" : true,
+        "w" : "one"
+      },
+      {
+        "d" : "th2/1415",
+        "n" : 1,
+        "w" : "only",
+        "zh" : "只；仅仅"
+      },
+      {
+        "d" : "onto",
+        "g" : "加入",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "onto"
+      },
+      {
+        "d" : "order",
+        "n" : 1,
+        "p" : true,
+        "w" : "order"
+      },
+      {
+        "d" : "outsider",
+        "n" : 1,
+        "w" : "outsider",
+        "zh" : "不被看好的竞争者"
+      },
+      {
+        "d" : "particular",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "particular",
+        "zh" : "讲究的；挑剔的"
+      },
+      {
+        "d" : "pass",
+        "g" : "发生而未被",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "pass"
+      },
+      {
+        "d" : "push",
+        "g" : "推动提升",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "pushed"
+      },
+      {
+        "d" : "rather",
+        "n" : 1,
+        "w" : "rather",
+        "zh" : "更确切地说"
+      },
+      {
+        "d" : "rather",
+        "n" : 2,
+        "p" : true,
+        "w" : "rather"
+      },
+      {
+        "d" : "regularity",
+        "g" : "常见现象",
+        "n" : 1,
+        "w" : "regularity"
+      },
+      {
+        "d" : "see",
+        "g" : "得知；见证",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "see"
+      },
+      {
+        "d" : "some",
+        "n" : 1,
+        "w" : "some",
+        "zh" : "一些人；一些事物"
+      },
+      {
+        "d" : "some",
+        "n" : 2,
+        "w" : "some",
+        "zh" : "一些人；一些事物"
+      },
+      {
+        "d" : "string",
+        "g" : "球拍弦",
+        "n" : 7,
+        "r" : "B2",
+        "w" : "string"
+      },
+      {
+        "d" : "string",
+        "g" : "球拍弦",
+        "n" : 4,
+        "r" : "B2",
+        "w" : "strings"
+      },
+      {
+        "d" : "string",
+        "g" : "球拍弦",
+        "n" : 5,
+        "r" : "B2",
+        "w" : "strings"
+      },
+      {
+        "d" : "strong",
+        "n" : 1,
+        "w" : "strongest",
+        "zh" : "强烈的；充分的"
+      },
+      {
+        "d" : "string",
+        "g" : "给球拍穿线",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "strung"
+      },
+      {
+        "d" : "study",
+        "n" : 1,
+        "w" : "studies",
+        "zh" : "学习；研究"
+      },
+      {
+        "d" : "tension",
+        "n" : 1,
+        "w" : "tension",
+        "zh" : "张力；拉力"
+      },
+      {
+        "d" : "today",
+        "n" : 1,
+        "w" : "today",
+        "zh" : "今天；现今"
+      },
+      {
+        "d" : "today",
+        "n" : 2,
+        "w" : "today",
+        "zh" : "今天；现今"
+      },
+      {
+        "d" : "way",
+        "g" : "方面",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "ways"
+      },
+      {
+        "d" : "weigh",
+        "n" : 1,
+        "w" : "weigh",
+        "zh" : "重量为"
+      },
+      {
+        "d" : "when",
+        "n" : 1,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "th2/2286",
+        "n" : 1,
+        "w" : "where",
+        "zh" : "在……的地方"
+      },
+      {
+        "d" : "th2/2286",
+        "n" : 2,
+        "w" : "where",
+        "zh" : "在……的情况下"
+      },
+      {
+        "d" : "th2/2286",
+        "n" : 3,
+        "w" : "where",
+        "zh" : "在……的情况下"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 1,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "yet",
+        "n" : 1,
+        "w" : "yet",
+        "zh" : "然而；可是"
+      }
+    ]
+  }
+}
