@@ -1,0 +1,1065 @@
+{
+  "file" : "004 The persistence and peril of misinformation.txt",
+  "key" : "170ae69b089c45a5",
+  "phrases" : {
+    "date" : "2026-12-12T08:35:43Z",
+    "list" : [
+      {
+        "p" : [
+          "look||looked,looking,looks at"
+        ],
+        "w" : "look at something",
+        "zh" : "探讨某事"
+      },
+      {
+        "p" : [
+          "lie||lain,lay,lies,lying to"
+        ],
+        "w" : "lie to someone",
+        "zh" : "对某人说谎"
+      },
+      {
+        "p" : [
+          "verbal||verbals communication||communications"
+        ],
+        "w" : "verbal communication",
+        "zh" : "语言交流"
+      },
+      {
+        "p" : [
+          "gain||gained,gaining,gains a strategic advantage||advantaged,advantages,advantaging"
+        ],
+        "w" : "gain a strategic advantage",
+        "zh" : "取得战略优势"
+      },
+      {
+        "p" : [
+          "motivate||motivated,motivates,motivating … to action||actioned,actioning,actions"
+        ],
+        "w" : "motivate someone to action",
+        "zh" : "促使某人采取行动"
+      },
+      {
+        "p" : [
+          "interpersonal bonds|bond|bond,bonded,bonding"
+        ],
+        "w" : "interpersonal bonds",
+        "zh" : "人际纽带"
+      },
+      {
+        "p" : [
+          "across the globe||globed,globes"
+        ],
+        "w" : "across the globe",
+        "zh" : "遍及全球"
+      },
+      {
+        "p" : [
+          "potential||potentials for"
+        ],
+        "w" : "potential for something",
+        "zh" : "某事发生的可能性"
+      },
+      {
+        "p" : [
+          "loom||loomed,looming,looms large"
+        ],
+        "w" : "loom large",
+        "zh" : "显得格外突出"
+      },
+      {
+        "p" : [
+          "over||overs time||timed,times,timing"
+        ],
+        "w" : "over time",
+        "zh" : "随着时间推移"
+      },
+      {
+        "p" : [
+          "mass||massed,masses,massing communication||communications"
+        ],
+        "w" : "mass communication",
+        "zh" : "大众传播"
+      },
+      {
+        "p" : [
+          "lead||leading,leads,led … to"
+        ],
+        "w" : "lead someone to do something",
+        "zh" : "促使某人做某事"
+      },
+      {
+        "p" : [
+          "among others|other|other"
+        ],
+        "w" : "among others",
+        "zh" : "等等"
+      },
+      {
+        "p" : [
+          "in other||others words|word|word,worded,wording"
+        ],
+        "w" : "in other words",
+        "zh" : "换言之"
+      },
+      {
+        "p" : [
+          "hold||held,holding,holds a misperception||misperceptions"
+        ],
+        "w" : "hold a misperception",
+        "zh" : "抱有错误认识"
+      },
+      {
+        "p" : [
+          "false beliefs|belief|belief"
+        ],
+        "w" : "false beliefs",
+        "zh" : "错误信念"
+      },
+      {
+        "p" : [
+          "social harmony||harmonies"
+        ],
+        "w" : "social harmony",
+        "zh" : "社会和谐"
+      },
+      {
+        "p" : [
+          "political climate||climates"
+        ],
+        "w" : "political climate",
+        "zh" : "政治环境"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was related|relate|relate,relates,relating to"
+        ],
+        "w" : "be related to something",
+        "zh" : "与某事有关"
+      },
+      {
+        "p" : [
+          "warrant||warranted,warranting,warrants … attention||attentions"
+        ],
+        "w" : "warrant someone's attention",
+        "zh" : "值得某人关注"
+      },
+      {
+        "p" : [
+          "policy||policies maker||makers"
+        ],
+        "w" : "policy maker",
+        "zh" : "政策制定者"
+      },
+      {
+        "p" : [
+          "tend||tended,tending,tends to"
+        ],
+        "w" : "tend to do something",
+        "zh" : "往往会做某事"
+      },
+      {
+        "p" : [
+          "print||printed,printing,prints media"
+        ],
+        "w" : "print media",
+        "zh" : "印刷媒体"
+      },
+      {
+        "p" : [
+          "enjoy||enjoyed,enjoying,enjoys wide exposure||exposures"
+        ],
+        "w" : "enjoy wide exposure",
+        "zh" : "得到广泛曝光"
+      },
+      {
+        "p" : [
+          "hold||held,holding,holds tremendous importance"
+        ],
+        "w" : "hold tremendous importance",
+        "zh" : "极为重要"
+      },
+      {
+        "p" : [
+          "come||came,comes,coming across"
+        ],
+        "w" : "come across something",
+        "zh" : "偶然遇到某事物"
+      },
+      {
+        "p" : [
+          "label||labelled,labelling,labels … as"
+        ],
+        "w" : "label something as something",
+        "zh" : "把某事物归为某类"
+      },
+      {
+        "p" : [
+          "information engagement||engagements"
+        ],
+        "w" : "information engagement",
+        "zh" : "与信息的互动"
+      },
+      {
+        "p" : [
+          "by default||defaulted,defaulting,defaults"
+        ],
+        "w" : "by default",
+        "zh" : "默认地"
+      },
+      {
+        "p" : [
+          "cognitive process||processed,processes,processing"
+        ],
+        "w" : "cognitive process",
+        "zh" : "认知过程"
+      },
+      {
+        "p" : [
+          "empirical||empiricals evidence||evidenced,evidences,evidencing"
+        ],
+        "w" : "empirical evidence",
+        "zh" : "实证证据"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was consistent with"
+        ],
+        "w" : "be consistent with something",
+        "zh" : "与某事物一致"
+      },
+      {
+        "p" : [
+          "mental resources|resource|resource,resourced,resourcing"
+        ],
+        "w" : "mental resources",
+        "zh" : "心智资源"
+      },
+      {
+        "p" : [
+          "reside||resided,resides,residing in"
+        ],
+        "w" : "reside in something",
+        "zh" : "存在于某处"
+      },
+      {
+        "p" : [
+          "in support||supported,supporting,supports of"
+        ],
+        "w" : "in support of something",
+        "zh" : "为支持某事"
+      },
+      {
+        "p" : [
+          "focus||foci,focused,focuses,focusing on"
+        ],
+        "w" : "focus on something",
+        "zh" : "着重于某事"
+      },
+      {
+        "p" : [
+          "post||posted,posting,posts hoc||hocs"
+        ],
+        "w" : "post hoc",
+        "zh" : "事后的"
+      },
+      {
+        "p" : [
+          "food||foods and drug||drugged,drugging,drugs administration||administrations"
+        ],
+        "w" : "Food and Drug Administration",
+        "zh" : "食品药品管理局"
+      },
+      {
+        "p" : [
+          "prescription||prescriptions drug||drugged,drugging,drugs"
+        ],
+        "w" : "prescription drug",
+        "zh" : "处方药"
+      },
+      {
+        "p" : [
+          "in violation||violations of"
+        ],
+        "w" : "in violation of something",
+        "zh" : "违反某项规定"
+      },
+      {
+        "p" : [
+          "keep||keeping,keeps,kept … off||offed,offing,offs the airwaves"
+        ],
+        "w" : "keep something off the airwaves",
+        "zh" : "阻止某内容在广播电视中播出"
+      },
+      {
+        "p" : [
+          "frame||framed,frames,framing a message||messaged,messages,messaging"
+        ],
+        "w" : "frame a message",
+        "zh" : "组织信息的表述"
+      },
+      {
+        "p" : [
+          "sensitize||sensitized,sensitizes,sensitizing … to"
+        ],
+        "w" : "sensitize someone to something",
+        "zh" : "提高某人对某事的警觉"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was unaware of"
+        ],
+        "w" : "be unaware of something",
+        "zh" : "没有意识到某事"
+      },
+      {
+        "p" : [
+          "media literacy||literacies"
+        ],
+        "w" : "media literacy",
+        "zh" : "媒介素养"
+      },
+      {
+        "p" : [
+          "elementary school||schooled,schooling,schools"
+        ],
+        "w" : "elementary school",
+        "zh" : "小学"
+      },
+      {
+        "p" : [
+          "point||pointed,pointing,points to"
+        ],
+        "w" : "point to something",
+        "zh" : "指出某事物"
+      },
+      {
+        "p" : [
+          "fake||faked,fakes,faking news"
+        ],
+        "w" : "fake news",
+        "zh" : "假新闻"
+      },
+      {
+        "p" : [
+          "distinguish||distinguished,distinguishes,distinguishing between"
+        ],
+        "w" : "distinguish between things",
+        "zh" : "区分不同事物"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was based|base|base,bases,basing in fact||facts"
+        ],
+        "w" : "be based in fact",
+        "zh" : "以事实为根据"
+      },
+      {
+        "p" : [
+          "find||finding,finds,found prominence||prominences"
+        ],
+        "w" : "find prominence",
+        "zh" : "受到广泛关注"
+      },
+      {
+        "p" : [
+          "scientific consensus"
+        ],
+        "w" : "scientific consensus",
+        "zh" : "科学共识"
+      },
+      {
+        "p" : [
+          "social reality||realities"
+        ],
+        "w" : "social reality",
+        "zh" : "社会现实"
+      },
+      {
+        "p" : [
+          "as a result||resulted,resulting,results of"
+        ],
+        "w" : "as a result of something",
+        "zh" : "由于某事"
+      },
+      {
+        "p" : [
+          "inevitable part of"
+        ],
+        "w" : "an inevitable part of something",
+        "zh" : "某事不可避免的一部分"
+      },
+      {
+        "p" : [
+          "reach a large audience"
+        ],
+        "w" : "reach a large audience",
+        "zh" : "触及大量受众"
+      },
+      {
+        "p" : [
+          "first of all"
+        ],
+        "w" : "first of all",
+        "zh" : "首先"
+      },
+      {
+        "p" : [
+          "garner debate"
+        ],
+        "w" : "garner debate",
+        "zh" : "引发争论"
+      },
+      {
+        "p" : [
+          "tag … as"
+        ],
+        "w" : "tag something as something",
+        "zh" : "把某事物标记为……"
+      },
+      {
+        "p" : [
+          "as early as"
+        ],
+        "w" : "as early as something",
+        "zh" : "早在……"
+      },
+      {
+        "p" : [
+          "coordinated|coordinate efforts|effort"
+        ],
+        "w" : "coordinated efforts",
+        "zh" : "协同努力"
+      }
+    ],
+    "model" : "claude-opus-5-5",
+    "prompt" : "phrases-2"
+  },
+  "words" : {
+    "date" : "2026-12-12T08:36:38Z",
+    "lexicon" : "42fe87869cfa",
+    "model" : "claude-opus-5-5",
+    "prompt" : "words-2",
+    "senses" : [
+      {
+        "d" : "about",
+        "n" : 1,
+        "p" : true,
+        "w" : "about"
+      },
+      {
+        "d" : "accept",
+        "n" : 1,
+        "w" : "accept",
+        "zh" : "承认；认可"
+      },
+      {
+        "d" : "accept",
+        "n" : 1,
+        "w" : "accepts",
+        "zh" : "承认；认可"
+      },
+      {
+        "d" : "accessible",
+        "n" : 1,
+        "w" : "accessible",
+        "zh" : "易懂的"
+      },
+      {
+        "d" : "account",
+        "n" : 1,
+        "w" : "account",
+        "zh" : "叙述；报告"
+      },
+      {
+        "d" : "addition",
+        "n" : 1,
+        "p" : true,
+        "w" : "addition"
+      },
+      {
+        "d" : "administration",
+        "n" : 1,
+        "w" : "administration",
+        "zh" : "政府；行政管理层"
+      },
+      {
+        "d" : "agency",
+        "n" : 1,
+        "w" : "agencies",
+        "zh" : "专门机构；政府部门"
+      },
+      {
+        "d" : "also",
+        "n" : 3,
+        "p" : true,
+        "w" : "also"
+      },
+      {
+        "d" : "among",
+        "n" : 2,
+        "w" : "among",
+        "zh" : "在某群体之中"
+      },
+      {
+        "d" : "among",
+        "n" : 4,
+        "w" : "among",
+        "zh" : "在某群体之中"
+      },
+      {
+        "d" : "another",
+        "n" : 1,
+        "p" : true,
+        "w" : "another"
+      },
+      {
+        "d" : "another",
+        "n" : 2,
+        "p" : true,
+        "w" : "another"
+      },
+      {
+        "d" : "apparent",
+        "n" : 1,
+        "w" : "apparent",
+        "zh" : "表面上的；看似的"
+      },
+      {
+        "d" : "apparent",
+        "n" : 2,
+        "w" : "apparent",
+        "zh" : "表面上的；看似的"
+      },
+      {
+        "d" : "appear",
+        "n" : 1,
+        "w" : "appear",
+        "zh" : "似乎；显得"
+      },
+      {
+        "d" : "argue",
+        "n" : 1,
+        "w" : "argued",
+        "zh" : "论证；主张"
+      },
+      {
+        "d" : "argue",
+        "n" : 2,
+        "w" : "argued",
+        "zh" : "论证；主张"
+      },
+      {
+        "d" : "before",
+        "n" : 1,
+        "w" : "before",
+        "zh" : "在……以前"
+      },
+      {
+        "d" : "broadcast",
+        "n" : 1,
+        "w" : "broadcast",
+        "zh" : "广播；播送"
+      },
+      {
+        "d" : "th3/2940",
+        "n" : 1,
+        "w" : "censoring",
+        "zh" : "审查并删禁内容"
+      },
+      {
+        "d" : "claim",
+        "n" : 1,
+        "w" : "claims",
+        "zh" : "说法；索赔要求"
+      },
+      {
+        "d" : "conflict",
+        "n" : 1,
+        "w" : "conflicting",
+        "zh" : "相冲突；相抵触"
+      },
+      {
+        "d" : "th2/418",
+        "n" : 1,
+        "w" : "consistent",
+        "zh" : "相符的；一致的"
+      },
+      {
+        "d" : "content",
+        "n" : 1,
+        "w" : "content",
+        "zh" : "内容；含量"
+      },
+      {
+        "d" : "correct",
+        "n" : 1,
+        "w" : "correct",
+        "zh" : "改正；纠正；批改"
+      },
+      {
+        "d" : "develop",
+        "n" : 1,
+        "w" : "developed",
+        "zh" : "开发；研制"
+      },
+      {
+        "d" : "developing",
+        "g" : "开发；研究",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "developing"
+      },
+      {
+        "d" : "development",
+        "n" : 1,
+        "w" : "development",
+        "zh" : "开发；研制"
+      },
+      {
+        "d" : "direct",
+        "n" : 1,
+        "w" : "direct",
+        "zh" : "直接的；直达的"
+      },
+      {
+        "d" : "distribute",
+        "n" : 1,
+        "w" : "distributed",
+        "zh" : "使分布；使散布"
+      },
+      {
+        "d" : "th3/3159",
+        "n" : 1,
+        "w" : "downstream",
+        "zh" : "流程后段的；后续的"
+      },
+      {
+        "d" : "effort",
+        "n" : 1,
+        "w" : "effort",
+        "zh" : "尝试；有组织的行动"
+      },
+      {
+        "d" : "effort",
+        "n" : 1,
+        "w" : "efforts",
+        "zh" : "尝试；有组织的行动"
+      },
+      {
+        "d" : "electronic",
+        "n" : 2,
+        "w" : "electronic",
+        "zh" : "电子形式的；数字化的"
+      },
+      {
+        "d" : "environment",
+        "n" : 1,
+        "w" : "environment",
+        "zh" : "生活或工作环境"
+      },
+      {
+        "d" : "even",
+        "n" : 4,
+        "p" : true,
+        "w" : "even"
+      },
+      {
+        "d" : "example",
+        "n" : 1,
+        "p" : true,
+        "w" : "example"
+      },
+      {
+        "d" : "th2/788",
+        "n" : 1,
+        "w" : "exposure",
+        "zh" : "曝光度；公众关注"
+      },
+      {
+        "d" : "th3/3290",
+        "n" : 1,
+        "w" : "falsehood",
+        "zh" : "虚假；说谎"
+      },
+      {
+        "d" : "globe",
+        "n" : 1,
+        "w" : "globe",
+        "zh" : "地球；世界"
+      },
+      {
+        "d" : "influence",
+        "n" : 1,
+        "w" : "influence",
+        "zh" : "影响"
+      },
+      {
+        "d" : "intensive",
+        "n" : 1,
+        "w" : "intensive",
+        "zh" : "集约的；投入密集的"
+      },
+      {
+        "d" : "journey",
+        "n" : 1,
+        "w" : "journey",
+        "zh" : "发展历程"
+      },
+      {
+        "d" : "least",
+        "n" : 1,
+        "p" : true,
+        "w" : "least"
+      },
+      {
+        "d" : "least",
+        "n" : 2,
+        "p" : true,
+        "w" : "least"
+      },
+      {
+        "d" : "literacy",
+        "n" : 1,
+        "w" : "literacy",
+        "zh" : "某领域的基本素养"
+      },
+      {
+        "d" : "mass",
+        "n" : 2,
+        "w" : "mass",
+        "zh" : "大规模的；大众的"
+      },
+      {
+        "d" : "monitor",
+        "n" : 1,
+        "w" : "monitoring",
+        "zh" : "监测；监督"
+      },
+      {
+        "d" : "monitor",
+        "n" : 2,
+        "w" : "monitoring",
+        "zh" : "监测；监督"
+      },
+      {
+        "d" : "nature",
+        "n" : 1,
+        "w" : "nature",
+        "zh" : "性质；本质"
+      },
+      {
+        "d" : "need",
+        "n" : 1,
+        "w" : "needs",
+        "zh" : "需要；需求"
+      },
+      {
+        "d" : "th3/3803",
+        "n" : 1,
+        "w" : "notification",
+        "zh" : "通知行为；告知"
+      },
+      {
+        "d" : "observation",
+        "n" : 1,
+        "w" : "observation",
+        "zh" : "观察所得；评论"
+      },
+      {
+        "d" : "observation",
+        "n" : 2,
+        "w" : "observation",
+        "zh" : "观察所得；评论"
+      },
+      {
+        "d" : "observation",
+        "n" : 3,
+        "w" : "observation",
+        "zh" : "观察所得；评论"
+      },
+      {
+        "d" : "observation",
+        "n" : 1,
+        "w" : "observations",
+        "zh" : "观察所得；评论"
+      },
+      {
+        "d" : "once",
+        "n" : 1,
+        "w" : "once",
+        "zh" : "一旦；当……之后"
+      },
+      {
+        "d" : "one",
+        "n" : 1,
+        "p" : true,
+        "w" : "one"
+      },
+      {
+        "d" : "one",
+        "n" : 2,
+        "p" : true,
+        "w" : "one"
+      },
+      {
+        "d" : "one",
+        "n" : 3,
+        "w" : "one",
+        "zh" : "任何人；人们"
+      },
+      {
+        "d" : "one",
+        "n" : 4,
+        "w" : "one",
+        "zh" : "一个；某个事物"
+      },
+      {
+        "d" : "online",
+        "n" : 1,
+        "w" : "online",
+        "zh" : "在网上；联网地"
+      },
+      {
+        "d" : "th2/1415",
+        "n" : 2,
+        "w" : "only",
+        "zh" : "只；仅仅"
+      },
+      {
+        "d" : "th2/1415",
+        "n" : 4,
+        "p" : true,
+        "w" : "only"
+      },
+      {
+        "d" : "other",
+        "n" : 1,
+        "w" : "others",
+        "zh" : "另外的人或事物"
+      },
+      {
+        "d" : "other",
+        "n" : 2,
+        "w" : "others",
+        "zh" : "另外的人或事物"
+      },
+      {
+        "d" : "persistence",
+        "n" : 1,
+        "w" : "persistence",
+        "zh" : "持续存在；存留"
+      },
+      {
+        "d" : "physically",
+        "n" : 1,
+        "w" : "physically",
+        "zh" : "实际上；亲身地"
+      },
+      {
+        "d" : "program",
+        "n" : 1,
+        "w" : "program",
+        "zh" : "计划；课程；节目"
+      },
+      {
+        "d" : "program",
+        "n" : 1,
+        "w" : "programs",
+        "zh" : "计划；课程；节目"
+      },
+      {
+        "d" : "question",
+        "n" : 1,
+        "w" : "question",
+        "zh" : "议题；待解决的问题"
+      },
+      {
+        "d" : "rather",
+        "n" : 1,
+        "p" : true,
+        "w" : "rather"
+      },
+      {
+        "d" : "really",
+        "n" : 1,
+        "w" : "really",
+        "zh" : "真正地；实际上"
+      },
+      {
+        "d" : "recognition",
+        "n" : 1,
+        "w" : "recognition",
+        "zh" : "承认；正式认可"
+      },
+      {
+        "d" : "regard",
+        "g" : "关于",
+        "n" : 1,
+        "w" : "regarding"
+      },
+      {
+        "d" : "remedy",
+        "n" : 1,
+        "w" : "remedies",
+        "zh" : "解决办法；补救措施"
+      },
+      {
+        "d" : "remedy",
+        "n" : 2,
+        "w" : "remedies",
+        "zh" : "解决办法；补救措施"
+      },
+      {
+        "d" : "report",
+        "n" : 1,
+        "w" : "report",
+        "zh" : "报告；报道"
+      },
+      {
+        "d" : "robust",
+        "n" : 1,
+        "w" : "robust",
+        "zh" : "稳健可靠的"
+      },
+      {
+        "d" : "th3/4211",
+        "g" : "单一的",
+        "n" : 1,
+        "w" : "singular"
+      },
+      {
+        "d" : "some",
+        "n" : 1,
+        "w" : "some",
+        "zh" : "一些人；一些事物"
+      },
+      {
+        "d" : "state",
+        "n" : 1,
+        "w" : "states",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "story",
+        "n" : 1,
+        "w" : "stories",
+        "zh" : "新闻报道"
+      },
+      {
+        "d" : "such",
+        "n" : 1,
+        "p" : true,
+        "w" : "such"
+      },
+      {
+        "d" : "such",
+        "n" : 2,
+        "p" : true,
+        "w" : "such"
+      },
+      {
+        "d" : "suggest",
+        "n" : 1,
+        "w" : "suggested",
+        "zh" : "表明；暗示"
+      },
+      {
+        "d" : "suggest",
+        "n" : 1,
+        "w" : "suggests",
+        "zh" : "表明；暗示"
+      },
+      {
+        "d" : "th2/2097",
+        "n" : 1,
+        "w" : "then",
+        "zh" : "然后；接着"
+      },
+      {
+        "d" : "through",
+        "n" : 1,
+        "w" : "through",
+        "zh" : "通过；凭借"
+      },
+      {
+        "d" : "through",
+        "n" : 2,
+        "w" : "through",
+        "zh" : "通过；凭借"
+      },
+      {
+        "d" : "time",
+        "n" : 5,
+        "w" : "time",
+        "zh" : "次；回"
+      },
+      {
+        "d" : "tool",
+        "n" : 1,
+        "w" : "tools",
+        "zh" : "手段；辅助工具"
+      },
+      {
+        "d" : "united",
+        "n" : 1,
+        "w" : "united",
+        "zh" : "联合的；统一的"
+      },
+      {
+        "d" : "warrant",
+        "n" : 1,
+        "w" : "warrant",
+        "zh" : "正当理由；依据"
+      },
+      {
+        "d" : "when",
+        "n" : 1,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "when",
+        "n" : 2,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "when",
+        "n" : 4,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "when",
+        "n" : 5,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "without",
+        "n" : 1,
+        "w" : "without",
+        "zh" : "未做某事"
+      },
+      {
+        "d" : "bad",
+        "n" : 1,
+        "w" : "worst",
+        "zh" : "严重的；有害的"
+      },
+      {
+        "d" : "yet",
+        "n" : 1,
+        "w" : "yet",
+        "zh" : "然而；可是"
+      },
+      {
+        "d" : "yet",
+        "n" : 2,
+        "w" : "yet",
+        "zh" : "然而；可是"
+      }
+    ]
+  }
+}
