@@ -1,0 +1,46 @@
+{
+  "ant" : [
+
+  ],
+  "cefr" : "C2",
+  "col" : [
+    "Eurasian lynx｜欧亚猞猁",
+    "Canada lynx｜加拿大猞猁",
+    "lynx population｜猞猁种群",
+    "lynx habitat｜猞猁栖息地"
+  ],
+  "date" : "2026-12-11T22:11:57Z",
+  "ex" : [
+    {
+      "en" : "We watched a lynx slip quietly between the snowy trees.",
+      "zh" : "我们看着一只猞猁悄悄穿过积雪的树林。"
+    },
+    {
+      "en" : "Protecting forest corridors allows lynx to move between habitats and find mates across a wider area.",
+      "zh" : "保护森林生态廊道能让猞猁在不同栖息地之间活动，并在更大的范围内寻找配偶。"
+    }
+  ],
+  "fam" : [
+
+  ],
+  "flag" : "",
+  "imageModel" : "Codex",
+  "model" : "gpt-6.2-sol",
+  "scene" : "A lynx steps out from behind a snowy pine, its short tail visible and dark tufts sticking up from its pointed ears.",
+  "senses" : [
+    {
+      "en" : "a wild cat with tufts on its ears and a short tail",
+      "pos" : "n.",
+      "zh" : "猞猁"
+    }
+  ],
+  "syn" : [
+
+  ],
+  "tip" : "复数可用 lynx，也可用 lynxes。",
+  "topic" : "nature",
+  "uk" : "/lɪŋks/",
+  "us" : "/lɪŋks/",
+  "voice" : "Talia",
+  "w" : "lynx"
+}
