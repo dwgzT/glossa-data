@@ -1,0 +1,45 @@
+{
+  "ant" : [
+
+  ],
+  "cefr" : "C2",
+  "col" : [
+    "an ancient chiefdom｜古代酋邦",
+    "form a chiefdom｜组成酋邦",
+    "rule a chiefdom｜统治酋邦"
+  ],
+  "date" : "2026-12-12T03:29:13Z",
+  "ex" : [
+    {
+      "en" : "Our guide showed us pottery from an ancient chiefdom.",
+      "zh" : "导游给我们看了一个古代酋邦留下的陶器。"
+    },
+    {
+      "en" : "Several farming villages formed a chiefdom under a leader who organized trade and settled disputes between communities.",
+      "zh" : "几个农业村落组成了一个酋邦，由一位首领组织贸易并调解村落间的纠纷。"
+    }
+  ],
+  "fam" : [
+    "chief (n.)"
+  ],
+  "flag" : "",
+  "imageModel" : "Codex",
+  "model" : "gpt-6.2-sol",
+  "scene" : "A chief seated in a hilltop courtyard hears a dispute between elders from the villages below.",
+  "senses" : [
+    {
+      "en" : "a society or territory governed by a chief",
+      "pos" : "n.",
+      "zh" : "酋邦；首领统治的地区"
+    }
+  ],
+  "syn" : [
+
+  ],
+  "tip" : "多见于历史和人类学，指由首领统治的政体。",
+  "topic" : "history",
+  "uk" : "/ˈtʃiːfdəm/",
+  "us" : "/ˈtʃifdəm/",
+  "voice" : "Talia",
+  "w" : "chiefdom"
+}
