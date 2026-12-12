@@ -2,7 +2,7 @@
   "file" : "002 How tennis rackets have changed.txt",
   "key" : "cf06d828457effee",
   "phrases" : {
-    "date" : "2026-12-12T08:22:51Z",
+    "date" : "2026-12-12T08:24:04Z",
     "list" : [
       {
         "p" : [
@@ -370,26 +370,61 @@
       },
       {
         "p" : [
+          "be particular with"
+        ],
+        "w" : "be particular with something",
+        "zh" : "对某事物很讲究"
+      },
+      {
+        "p" : [
           "line between … and"
         ],
         "w" : "the line between something and something",
-        "zh" : "两事物之间的界限"
+        "zh" : "某事物与另一事物之间的界线"
+      },
+      {
+        "p" : [
+          "in many ways|way"
+        ],
+        "w" : "in many ways",
+        "zh" : "在许多方面"
       },
       {
         "p" : [
           "by far"
         ],
         "w" : "by far",
-        "zh" : "……得多"
+        "zh" : "（用于强调比较级或最高级）远远；显然"
+      },
+      {
+        "p" : [
+          "make changes|change to"
+        ],
+        "w" : "make changes to something",
+        "zh" : "对某事物作出改动"
+      },
+      {
+        "p" : [
+          "replace … with"
+        ],
+        "w" : "replace something with something",
+        "zh" : "用某物替换另一物"
+      },
+      {
+        "p" : [
+          "in the days|day of"
+        ],
+        "w" : "in the days of something",
+        "zh" : "在……盛行的年代"
       }
     ],
-    "model" : "gpt-6.1-terra",
+    "model" : "gpt-6.2-sol",
     "prompt" : "phrases-2"
   },
   "words" : {
-    "date" : "2026-12-12T08:23:33Z",
+    "date" : "2026-12-12T08:24:59Z",
     "lexicon" : "42fe87869cfa",
-    "model" : "gpt-6.1-terra",
+    "model" : "gpt-6.2-sol",
     "prompt" : "words-2",
     "senses" : [
       {
@@ -412,7 +447,7 @@
       },
       {
         "d" : "base",
-        "g" : "以英国为基地",
+        "g" : "以某地为据点",
         "n" : 1,
         "r" : "B2",
         "w" : "based"
@@ -431,30 +466,24 @@
       },
       {
         "d" : "cross",
-        "g" : "球拍横弦",
+        "g" : "横向拍线",
         "n" : 1,
         "r" : "B2",
         "w" : "crosses"
       },
       {
         "d" : "cross",
-        "g" : "球拍横弦",
+        "g" : "横向拍线",
         "n" : 2,
         "r" : "B2",
         "w" : "crosses"
       },
       {
         "d" : "cross",
-        "g" : "横线",
+        "g" : "横向球拍弦",
         "n" : 3,
-        "r" : "B2",
+        "r" : "C2",
         "w" : "crosses"
-      },
-      {
-        "d" : "day",
-        "n" : 1,
-        "w" : "days",
-        "zh" : "时期；年代"
       },
       {
         "d" : "development",
@@ -494,6 +523,13 @@
         "zh" : "很；大大地"
       },
       {
+        "d" : "feel",
+        "g" : "摸起来",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "felt"
+      },
+      {
         "d" : "few",
         "n" : 2,
         "w" : "few",
@@ -507,14 +543,14 @@
       },
       {
         "d" : "far",
-        "g" : "进一步的",
+        "g" : "更多的",
         "n" : 1,
         "r" : "B2",
         "w" : "further"
       },
       {
         "d" : "game",
-        "g" : "竞技水平",
+        "g" : "球技",
         "n" : 1,
         "r" : "B2",
         "w" : "games"
@@ -533,7 +569,7 @@
       },
       {
         "d" : "grip",
-        "g" : "握把胶皮",
+        "g" : "球拍握把",
         "n" : 1,
         "w" : "grips"
       },
@@ -575,23 +611,23 @@
       },
       {
         "d" : "main",
-        "g" : "球拍竖弦",
+        "g" : "纵向拍线",
         "n" : 1,
         "r" : "B2",
         "w" : "mains"
       },
       {
         "d" : "main",
-        "g" : "球拍竖弦",
+        "g" : "纵向拍线",
         "n" : 2,
         "r" : "B2",
         "w" : "mains"
       },
       {
         "d" : "main",
-        "g" : "竖线",
+        "g" : "纵向球拍弦",
         "n" : 3,
-        "r" : "B2",
+        "r" : "C2",
         "w" : "mains"
       },
       {
@@ -628,8 +664,8 @@
       {
         "d" : "th2/1415",
         "n" : 1,
-        "w" : "only",
-        "zh" : "只；仅仅"
+        "p" : true,
+        "w" : "only"
       },
       {
         "d" : "onto",
@@ -651,22 +687,14 @@
         "zh" : "不被看好的竞争者"
       },
       {
-        "d" : "particular",
-        "n" : 1,
-        "r" : "C1",
-        "w" : "particular",
-        "zh" : "讲究的；挑剔的"
-      },
-      {
         "d" : "pass",
-        "g" : "发生而未被",
+        "g" : "过去",
         "n" : 1,
-        "r" : "C1",
+        "r" : "B2",
         "w" : "pass"
       },
       {
         "d" : "push",
-        "g" : "推动提升",
         "n" : 1,
         "r" : "B2",
         "w" : "pushed"
@@ -674,6 +702,7 @@
       {
         "d" : "rather",
         "n" : 1,
+        "r" : "B2",
         "w" : "rather",
         "zh" : "更确切地说"
       },
@@ -685,16 +714,9 @@
       },
       {
         "d" : "regularity",
-        "g" : "常见现象",
+        "g" : "常态",
         "n" : 1,
         "w" : "regularity"
-      },
-      {
-        "d" : "see",
-        "g" : "得知；见证",
-        "n" : 1,
-        "r" : "B2",
-        "w" : "see"
       },
       {
         "d" : "some",
@@ -707,27 +729,6 @@
         "n" : 2,
         "w" : "some",
         "zh" : "一些人；一些事物"
-      },
-      {
-        "d" : "string",
-        "g" : "球拍弦",
-        "n" : 7,
-        "r" : "B2",
-        "w" : "string"
-      },
-      {
-        "d" : "string",
-        "g" : "球拍弦",
-        "n" : 4,
-        "r" : "B2",
-        "w" : "strings"
-      },
-      {
-        "d" : "string",
-        "g" : "球拍弦",
-        "n" : 5,
-        "r" : "B2",
-        "w" : "strings"
       },
       {
         "d" : "strong",
@@ -737,9 +738,9 @@
       },
       {
         "d" : "string",
-        "g" : "给球拍穿线",
+        "g" : "给球拍穿弦",
         "n" : 2,
-        "r" : "B2",
+        "r" : "C1",
         "w" : "strung"
       },
       {
@@ -755,23 +756,10 @@
         "zh" : "张力；拉力"
       },
       {
-        "d" : "today",
-        "n" : 1,
-        "w" : "today",
-        "zh" : "今天；现今"
-      },
-      {
-        "d" : "today",
+        "d" : "visible",
         "n" : 2,
-        "w" : "today",
-        "zh" : "今天；现今"
-      },
-      {
-        "d" : "way",
-        "g" : "方面",
-        "n" : 1,
-        "r" : "B2",
-        "w" : "ways"
+        "w" : "visible",
+        "zh" : "明显的；显而易见的"
       },
       {
         "d" : "weigh",
@@ -808,6 +796,12 @@
         "n" : 1,
         "w" : "while",
         "zh" : "而；虽然"
+      },
+      {
+        "d" : "win",
+        "n" : 1,
+        "w" : "winning",
+        "zh" : "获胜；赢得"
       },
       {
         "d" : "yet",
