@@ -3,13 +3,13 @@
   <channel>
     <title>Glossa</title>
     <item>
-      <title>Glossa 1.6.1</title>
-      <pubDate>Wed, 09 Dec 2026 20:24:04 +0000</pubDate>
-      <sparkle:version>1.6.1</sparkle:version>
-      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <title>Glossa 1.7</title>
+      <pubDate>Sat, 12 Dec 2026 03:37:35 +0000</pubDate>
+      <sparkle:version>1.7</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>关于窗口显示文章数据和插画、发音的版本；下载插画和发音时窗口底部显示进度；「检查更新…」同时检查文章数据和插画、发音</description>
-      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.6.1/Glossa-1.6.1.zip" type="application/octet-stream" sparkle:edSignature="F77JCIEzlzJv5gydR+mP5USZiFU/Hx6DhpygwY2i20HI4+BiFgvFDe/Pb5N6ammVESxkxL8qBBvBHIO8fzqUAA==" length="9661228" />
+      <description>按需生成词条：选中词库里没有的词，右键「生成词条」（需 glossa-data 写权限），自动写释义、画插画、录读音，确认后上传，其他电脑自动同步；文件菜单「刷新词条」立即获取新词条；设置里加入 ElevenLabs；修复更新后 Codex 显示未登录</description>
+      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.7/Glossa-1.7.zip" type="application/octet-stream" sparkle:edSignature="lpNHvA0ogCYeagUzw3UuUQLpIg/kATubcWJnu9Wv//rDEEDQ+LIAXsP/OwK0gNTKmYLYRY/eRcBUIJ00Sq6CCw==" length="11036405" />
     </item>
   </channel>
 </rss>
