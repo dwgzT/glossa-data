@@ -1,0 +1,1165 @@
+{
+  "file" : "003 The pirates of the ancient Mediterranean.txt",
+  "key" : "104a32bb5b249d2f",
+  "phrases" : {
+    "date" : "2026-12-12T08:26:44Z",
+    "list" : [
+      {
+        "p" : [
+          "spring||sprang,springing,springs,sprung to mind||minded,minding,minds"
+        ],
+        "w" : "spring to mind",
+        "zh" : "浮现在脑海中"
+      },
+      {
+        "p" : [
+          "in command||commanded,commanding,commands of"
+        ],
+        "w" : "in command of something",
+        "zh" : "掌管某事物"
+      },
+      {
+        "p" : [
+          "tall sailing||sailings ship||shipped,shipping,ships"
+        ],
+        "w" : "tall sailing ship",
+        "zh" : "高桅帆船"
+      },
+      {
+        "p" : [
+          "caribbean sea||seas"
+        ],
+        "w" : "Caribbean Sea",
+        "zh" : "加勒比海"
+      },
+      {
+        "p" : [
+          "spread||spreading,spreads fear||feared,fearing,fears"
+        ],
+        "w" : "spread fear",
+        "zh" : "散播恐惧"
+      },
+      {
+        "p" : [
+          "merchant||merchanting,merchants ship||shipped,shipping,ships"
+        ],
+        "w" : "merchant ship",
+        "zh" : "商船"
+      },
+      {
+        "p" : [
+          "trade||traded,trades,trading route||routed,routes,routing"
+        ],
+        "w" : "trade route",
+        "zh" : "贸易路线"
+      },
+      {
+        "p" : [
+          "roman||romans republic||republics"
+        ],
+        "w" : "Roman Republic",
+        "zh" : "罗马共和国"
+      },
+      {
+        "p" : [
+          "under the command||commanded,commanding,commands of"
+        ],
+        "w" : "under the command of someone",
+        "zh" : "在某人的指挥下"
+      },
+      {
+        "p" : [
+          "transform||transformed,transforming,transforms … into"
+        ],
+        "w" : "transform something into something",
+        "zh" : "把某物转变为另一事物"
+      },
+      {
+        "p" : [
+          "mare||mares nostrum||nostrums"
+        ],
+        "w" : "Mare Nostrum",
+        "zh" : "我们的海"
+      },
+      {
+        "p" : [
+          "due to"
+        ],
+        "w" : "due to something",
+        "zh" : "由于某事"
+      },
+      {
+        "p" : [
+          "at this time||timed,times,timing"
+        ],
+        "w" : "at this time",
+        "zh" : "在当时"
+      },
+      {
+        "p" : [
+          "rely||relied,relies,relying heavily on"
+        ],
+        "w" : "rely heavily on something",
+        "zh" : "高度依赖某物"
+      },
+      {
+        "p" : [
+          "marine||marines resources|resource|resource,resourced,resourcing"
+        ],
+        "w" : "marine resources",
+        "zh" : "海洋资源"
+      },
+      {
+        "p" : [
+          "seafaring skill||skills"
+        ],
+        "w" : "seafaring skill",
+        "zh" : "航海技能"
+      },
+      {
+        "p" : [
+          "sailing|sail|sail,sailed,sails route||routed,routes,routing"
+        ],
+        "w" : "sailing route",
+        "zh" : "航线"
+      },
+      {
+        "p" : [
+          "turn||turned,turning,turns to"
+        ],
+        "w" : "turn to something",
+        "zh" : "转而借助或从事某事"
+      },
+      {
+        "p" : [
+          "ocean||oceans going||go,goes,gone,went caravel"
+        ],
+        "w" : "ocean-going caravel",
+        "zh" : "远洋卡拉维尔帆船"
+      },
+      {
+        "p" : [
+          "open||opened,opening,opens water||watered,watering,waters"
+        ],
+        "w" : "open water",
+        "zh" : "开阔水域"
+      },
+      {
+        "p" : [
+          "restrict||restricted,restricting,restricts … to"
+        ],
+        "w" : "restrict something to something",
+        "zh" : "把某事物限制在某范围内"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was caught|catch|catch,catches,catching in a trap||trapped,trapping,traps"
+        ],
+        "w" : "be caught in a trap",
+        "zh" : "陷入圈套"
+      },
+      {
+        "p" : [
+          "laden||laded,lades,lading with"
+        ],
+        "w" : "laden with something",
+        "zh" : "满载某物"
+      },
+      {
+        "p" : [
+          "have||had,has,having no other||others option||options but to"
+        ],
+        "w" : "have no other option but to do something",
+        "zh" : "别无选择只能做某事"
+      },
+      {
+        "p" : [
+          "resort||resorted,resorting,resorts to"
+        ],
+        "w" : "resort to something",
+        "zh" : "不得已借助某事物"
+      },
+      {
+        "p" : [
+          "first wave||waved,waves,waving of an attack||attacked,attacking,attacks"
+        ],
+        "w" : "the first wave of an attack",
+        "zh" : "第一波进攻"
+      },
+      {
+        "p" : [
+          "prepare||prepared,prepares,preparing the way||ways for"
+        ],
+        "w" : "prepare the way for someone or something",
+        "zh" : "为某人或某事物铺路"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was known|know|knew,know,knowing,knows for"
+        ],
+        "w" : "be known for something",
+        "zh" : "以某事闻名"
+      },
+      {
+        "p" : [
+          "safe||safes harbour||harboured,harbouring,harbours"
+        ],
+        "w" : "safe harbour",
+        "zh" : "安全港口"
+      },
+      {
+        "p" : [
+          "in return||returned,returning,returns"
+        ],
+        "w" : "in return",
+        "zh" : "作为回报"
+      },
+      {
+        "p" : [
+          "amarna letters|letter|letter,lettered,lettering"
+        ],
+        "w" : "Amarna Letters",
+        "zh" : "阿玛尔奈书信"
+      },
+      {
+        "p" : [
+          "diplomatic correspondence||correspondences"
+        ],
+        "w" : "diplomatic correspondence",
+        "zh" : "外交往来信函"
+      },
+      {
+        "p" : [
+          "pressing|press|press,pressed,presses issue||issued,issues,issuing"
+        ],
+        "w" : "pressing issue",
+        "zh" : "迫切问题"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was based|base|base,bases,basing in"
+        ],
+        "w" : "be based in somewhere",
+        "zh" : "以某地为基地"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was prepared|prepare|prepare,prepares,preparing to"
+        ],
+        "w" : "be prepared to do something",
+        "zh" : "愿意做某事"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was involved|involve|involve,involves,involving in"
+        ],
+        "w" : "be involved in something",
+        "zh" : "参与某事"
+      },
+      {
+        "p" : [
+          "everyday life||lives"
+        ],
+        "w" : "everyday life",
+        "zh" : "日常生活"
+      },
+      {
+        "p" : [
+          "engage||engaged,engages,engaging in"
+        ],
+        "w" : "engage in something",
+        "zh" : "参与某事"
+      },
+      {
+        "p" : [
+          "according|accord|accord,accorded,accords to"
+        ],
+        "w" : "according to someone",
+        "zh" : "据某人所说"
+      },
+      {
+        "p" : [
+          "make||made,makes,making a detour||detoured,detouring,detours"
+        ],
+        "w" : "make a detour",
+        "zh" : "绕道"
+      },
+      {
+        "p" : [
+          "for"
+        ],
+        "w" : "for oneself",
+        "zh" : "归自己所有"
+      },
+      {
+        "p" : [
+          "deal||dealing,deals,dealt with"
+        ],
+        "w" : "deal with something",
+        "zh" : "处理某事"
+      },
+      {
+        "p" : [
+          "profit||profited,profiting,profits from"
+        ],
+        "w" : "profit from something",
+        "zh" : "从某事中获益"
+      },
+      {
+        "p" : [
+          "steady||steadied,steadies,steadying source||sourced,sources,sourcing of"
+        ],
+        "w" : "a steady source of something",
+        "zh" : "某物的稳定来源"
+      },
+      {
+        "p" : [
+          "be||been,being,is,was essential||essentials for"
+        ],
+        "w" : "be essential for something",
+        "zh" : "对某事至关重要"
+      },
+      {
+        "p" : [
+          "mining industry||industries"
+        ],
+        "w" : "mining industry",
+        "zh" : "采矿业"
+      },
+      {
+        "p" : [
+          "leave||leaves,leaving,left … alone"
+        ],
+        "w" : "leave something alone",
+        "zh" : "不去碰某事物"
+      },
+      {
+        "p" : [
+          "grain||grained,graining,grains ship||shipped,shipping,ships"
+        ],
+        "w" : "grain ship",
+        "zh" : "运粮船"
+      },
+      {
+        "p" : [
+          "lead||leading,leads,led to"
+        ],
+        "w" : "lead to something",
+        "zh" : "导致某事"
+      },
+      {
+        "p" : [
+          "none other||others than"
+        ],
+        "w" : "none other than",
+        "zh" : "正是"
+      },
+      {
+        "p" : [
+          "by now"
+        ],
+        "w" : "by now",
+        "zh" : "到此时"
+      },
+      {
+        "p" : [
+          "outlive||outlived,outlives,outliving … usefulness"
+        ],
+        "w" : "outlive one's usefulness",
+        "zh" : "已失去利用价值"
+      },
+      {
+        "p" : [
+          "time||timed,times,timing has|have|had,have,having come||came,comes,coming for"
+        ],
+        "w" : "the time has come for something",
+        "zh" : "做某事的时机已到"
+      },
+      {
+        "p" : [
+          "concerted|concert|concert,concerting,concerts action||actioned,actioning,actions"
+        ],
+        "w" : "concerted action",
+        "zh" : "协同行动"
+      },
+      {
+        "p" : [
+          "take||taken,takes,taking,took personal command||commanded,commanding,commands"
+        ],
+        "w" : "take personal command",
+        "zh" : "亲自指挥"
+      },
+      {
+        "p" : [
+          "divide||divided,divides,dividing … into"
+        ],
+        "w" : "divide something into something",
+        "zh" : "把某物分成若干部分"
+      },
+      {
+        "p" : [
+          "cleanse||cleansed,cleanses,cleansing … of"
+        ],
+        "w" : "cleanse somewhere of someone or something",
+        "zh" : "清除某地的某人或某物"
+      },
+      {
+        "p" : [
+          "free||freed,freeing,frees of"
+        ],
+        "w" : "free of something",
+        "zh" : "没有某事物"
+      },
+      {
+        "p" : [
+          "at the hands|hand|hand,handed,handing of"
+        ],
+        "w" : "at the hands of someone",
+        "zh" : "因某人的行为而遭殃"
+      },
+      {
+        "p" : [
+          "long||longed,longing,longs term||termed,terming,terms solution||solutions to"
+        ],
+        "w" : "a long-term solution to something",
+        "zh" : "解决某事的长久办法"
+      },
+      {
+        "p" : [
+          "remain unchanged"
+        ],
+        "w" : "remain unchanged",
+        "zh" : "保持不变"
+      },
+      {
+        "p" : [
+          "threaten … interests|interest"
+        ],
+        "w" : "threaten someone's interests",
+        "zh" : "威胁某人的利益"
+      },
+      {
+        "p" : [
+          "during the reign of"
+        ],
+        "w" : "during the reign of someone",
+        "zh" : "在某人统治期间"
+      },
+      {
+        "p" : [
+          "it is|be reasonable to assume"
+        ],
+        "w" : "it is reasonable to assume",
+        "zh" : "有理由推测"
+      },
+      {
+        "p" : [
+          "in addition"
+        ],
+        "w" : "in addition",
+        "zh" : "此外"
+      },
+      {
+        "p" : [
+          "boost the economy"
+        ],
+        "w" : "boost the economy",
+        "zh" : "促进经济发展"
+      },
+      {
+        "p" : [
+          "be troubled|trouble by"
+        ],
+        "w" : "be troubled by something",
+        "zh" : "受某事困扰"
+      },
+      {
+        "p" : [
+          "despite … best|good efforts|effort"
+        ],
+        "w" : "despite someone's best efforts",
+        "zh" : "尽管某人竭尽全力"
+      },
+      {
+        "p" : [
+          "cause disruption to"
+        ],
+        "w" : "cause disruption to something",
+        "zh" : "对某事造成干扰"
+      },
+      {
+        "p" : [
+          "reject … claim"
+        ],
+        "w" : "reject someone's claim",
+        "zh" : "驳回某人的说法"
+      },
+      {
+        "p" : [
+          "in all aspects|aspect of life"
+        ],
+        "w" : "in all aspects of life",
+        "zh" : "在生活的方方面面"
+      },
+      {
+        "p" : [
+          "be not beyond"
+        ],
+        "w" : "be not beyond doing something",
+        "zh" : "不惜做某事"
+      },
+      {
+        "p" : [
+          "be hampered|hamper by"
+        ],
+        "w" : "be hampered by something",
+        "zh" : "受到某事的阻碍"
+      },
+      {
+        "p" : [
+          "be well aware"
+        ],
+        "w" : "be well aware",
+        "zh" : "清楚地意识到"
+      }
+    ],
+    "model" : "gemini-4-neon",
+    "prompt" : "phrases-2"
+  },
+  "words" : {
+    "date" : "2026-12-12T08:29:22Z",
+    "lexicon" : "42fe87869cfa",
+    "model" : "gemini-4-neon",
+    "prompt" : "words-2",
+    "senses" : [
+      {
+        "d" : "across",
+        "n" : 1,
+        "w" : "across",
+        "zh" : "在……对面；遍及"
+      },
+      {
+        "d" : "action",
+        "n" : 1,
+        "w" : "actions",
+        "zh" : "行为；举动"
+      },
+      {
+        "d" : "add",
+        "n" : 1,
+        "w" : "add",
+        "zh" : "补充说"
+      },
+      {
+        "d" : "another",
+        "n" : 1,
+        "w" : "another",
+        "zh" : "另一个；再一个"
+      },
+      {
+        "d" : "arrangement",
+        "n" : 1,
+        "w" : "arrangement",
+        "zh" : "商定；协议"
+      },
+      {
+        "d" : "ask",
+        "n" : 1,
+        "w" : "asking",
+        "zh" : "请求；要求"
+      },
+      {
+        "d" : "attempt",
+        "n" : 1,
+        "w" : "attempts",
+        "zh" : "尝试；努力"
+      },
+      {
+        "d" : "avoid",
+        "n" : 1,
+        "w" : "avoiding",
+        "zh" : "避开；躲避"
+      },
+      {
+        "d" : "before",
+        "n" : 1,
+        "w" : "before",
+        "zh" : "在……以前"
+      },
+      {
+        "d" : "between",
+        "n" : 1,
+        "w" : "between",
+        "zh" : "涉及双方或多方；由…共享"
+      },
+      {
+        "d" : "th2/357",
+        "n" : 1,
+        "w" : "command",
+        "zh" : "指挥权；掌握"
+      },
+      {
+        "d" : "th2/357",
+        "n" : 2,
+        "w" : "command",
+        "zh" : "指挥权；掌握"
+      },
+      {
+        "d" : "th2/357",
+        "n" : 3,
+        "w" : "command",
+        "zh" : "指挥权；掌握"
+      },
+      {
+        "d" : "cover",
+        "n" : 1,
+        "w" : "covered",
+        "zh" : "包括；涉及；足以支付"
+      },
+      {
+        "d" : "day",
+        "n" : 1,
+        "w" : "day",
+        "zh" : "时期；年代"
+      },
+      {
+        "d" : "each",
+        "n" : 1,
+        "w" : "each",
+        "zh" : "每一个；各自"
+      },
+      {
+        "d" : "employ",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "employing",
+        "zh" : "使用；采用"
+      },
+      {
+        "d" : "th2/716",
+        "g" : "助长；促使",
+        "n" : 1,
+        "w" : "encouraging"
+      },
+      {
+        "d" : "engage",
+        "n" : 1,
+        "w" : "engaging",
+        "zh" : "参与；从事"
+      },
+      {
+        "d" : "experience",
+        "n" : 1,
+        "w" : "experience",
+        "zh" : "经历；体验"
+      },
+      {
+        "d" : "fund",
+        "n" : 1,
+        "w" : "funds",
+        "zh" : "资金；财力"
+      },
+      {
+        "d" : "general",
+        "n" : 1,
+        "w" : "general",
+        "zh" : "将军"
+      },
+      {
+        "d" : "geography",
+        "n" : 1,
+        "w" : "geography",
+        "zh" : "地理特征；地形"
+      },
+      {
+        "d" : "geography",
+        "n" : 2,
+        "w" : "geography",
+        "zh" : "地理特征；地形"
+      },
+      {
+        "d" : "th3/3402",
+        "n" : 1,
+        "w" : "glorified",
+        "zh" : "美化；颂扬"
+      },
+      {
+        "d" : "great",
+        "n" : 1,
+        "w" : "great",
+        "zh" : "巨大的；程度很高的"
+      },
+      {
+        "d" : "hold",
+        "g" : "具有；拥有",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "held"
+      },
+      {
+        "d" : "high",
+        "n" : 1,
+        "w" : "high",
+        "zh" : "大量的；高水平的"
+      },
+      {
+        "d" : "home",
+        "g" : "荷马",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "homer"
+      },
+      {
+        "d" : "image",
+        "n" : 1,
+        "w" : "image",
+        "zh" : "脑海中的形象"
+      },
+      {
+        "d" : "instance",
+        "n" : 1,
+        "p" : true,
+        "w" : "instance"
+      },
+      {
+        "d" : "interest",
+        "g" : "利益；权益",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "interests"
+      },
+      {
+        "d" : "invention",
+        "n" : 1,
+        "w" : "invention",
+        "zh" : "发明；创造"
+      },
+      {
+        "d" : "th2/1173",
+        "n" : 1,
+        "w" : "itself",
+        "zh" : "它本身"
+      },
+      {
+        "d" : "know",
+        "n" : 1,
+        "p" : true,
+        "w" : "known"
+      },
+      {
+        "d" : "locate",
+        "n" : 1,
+        "w" : "located",
+        "zh" : "设于；把…安置在"
+      },
+      {
+        "d" : "mediterranean",
+        "n" : 1,
+        "w" : "mediterranean",
+        "zh" : "地中海"
+      },
+      {
+        "d" : "mention",
+        "n" : 1,
+        "w" : "mentions",
+        "zh" : "提到；说起"
+      },
+      {
+        "d" : "more",
+        "n" : 1,
+        "w" : "more",
+        "zh" : "更多；额外的数量"
+      },
+      {
+        "d" : "most",
+        "n" : 2,
+        "w" : "most",
+        "zh" : "大多数；最大部分"
+      },
+      {
+        "d" : "most",
+        "n" : 3,
+        "w" : "most",
+        "zh" : "大多数；最大部分"
+      },
+      {
+        "d" : "most",
+        "n" : 4,
+        "w" : "most",
+        "zh" : "最；非常"
+      },
+      {
+        "d" : "number",
+        "n" : 1,
+        "w" : "number",
+        "zh" : "数量"
+      },
+      {
+        "d" : "number",
+        "n" : 1,
+        "w" : "numbers",
+        "zh" : "数量"
+      },
+      {
+        "d" : "odyssey",
+        "g" : "《奥德赛》",
+        "n" : 1,
+        "w" : "odyssey"
+      },
+      {
+        "d" : "once",
+        "n" : 1,
+        "w" : "once",
+        "zh" : "一旦；当……之后"
+      },
+      {
+        "d" : "one",
+        "n" : 1,
+        "w" : "one",
+        "zh" : "任何人；人们"
+      },
+      {
+        "d" : "one",
+        "n" : 2,
+        "w" : "one",
+        "zh" : "任何人；人们"
+      },
+      {
+        "d" : "th2/1415",
+        "n" : 2,
+        "w" : "only",
+        "zh" : "只；仅仅"
+      },
+      {
+        "d" : "operate",
+        "g" : "活动；行动",
+        "n" : 1,
+        "w" : "operating"
+      },
+      {
+        "d" : "th3/3849",
+        "n" : 1,
+        "w" : "outlived",
+        "zh" : "比……持续更久"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 1,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 2,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 3,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 4,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 5,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 6,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 7,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 8,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 9,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 10,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 11,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 12,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 13,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "th3/3934",
+        "n" : 14,
+        "w" : "piracy",
+        "zh" : "海盗活动"
+      },
+      {
+        "d" : "possess",
+        "n" : 1,
+        "w" : "possessed",
+        "zh" : "具有；具备"
+      },
+      {
+        "d" : "powerful",
+        "n" : 1,
+        "w" : "powerful",
+        "zh" : "有权势的；影响力大的"
+      },
+      {
+        "d" : "productive",
+        "n" : 1,
+        "w" : "productive",
+        "zh" : "高产的；生产力强的"
+      },
+      {
+        "d" : "th2/1669",
+        "n" : 1,
+        "w" : "raiding",
+        "zh" : "突袭；突击搜查"
+      },
+      {
+        "d" : "th2/1670",
+        "n" : 1,
+        "w" : "ranking",
+        "zh" : "地位较高的"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 2,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 3,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 4,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 5,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 6,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 7,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rome",
+        "g" : "古罗马",
+        "n" : 8,
+        "r" : "B2",
+        "w" : "rome"
+      },
+      {
+        "d" : "rule",
+        "n" : 1,
+        "w" : "rule",
+        "zh" : "统治；管辖"
+      },
+      {
+        "d" : "ruler",
+        "n" : 1,
+        "w" : "rulers",
+        "zh" : "统治者"
+      },
+      {
+        "d" : "sailing",
+        "g" : "航行",
+        "n" : 3,
+        "r" : "B2",
+        "w" : "sailing"
+      },
+      {
+        "d" : "senate",
+        "n" : 1,
+        "w" : "senate",
+        "zh" : "古罗马元老院"
+      },
+      {
+        "d" : "serve",
+        "n" : 1,
+        "w" : "serve",
+        "zh" : "为……服务；履行职责"
+      },
+      {
+        "d" : "state",
+        "n" : 1,
+        "w" : "state",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "state",
+        "n" : 2,
+        "w" : "state",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "state",
+        "n" : 1,
+        "w" : "states",
+        "zh" : "国家；州；政府"
+      },
+      {
+        "d" : "strike",
+        "g" : "发动袭击",
+        "n" : 1,
+        "w" : "strike"
+      },
+      {
+        "d" : "subject",
+        "g" : "臣民",
+        "n" : 1,
+        "r" : "C1",
+        "w" : "subjects"
+      },
+      {
+        "d" : "threaten",
+        "n" : 1,
+        "w" : "threatened",
+        "zh" : "危及；可能造成"
+      },
+      {
+        "d" : "threaten",
+        "n" : 1,
+        "w" : "threatening",
+        "zh" : "危及；可能造成"
+      },
+      {
+        "d" : "time",
+        "g" : "时代；时期",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "times"
+      },
+      {
+        "d" : "toward",
+        "n" : 1,
+        "w" : "towards",
+        "zh" : "对于；对待"
+      },
+      {
+        "d" : "turkey",
+        "g" : "土耳其",
+        "n" : 1,
+        "r" : "B2",
+        "w" : "turkey"
+      },
+      {
+        "d" : "until",
+        "n" : 1,
+        "w" : "until",
+        "zh" : "直到……时"
+      },
+      {
+        "d" : "th2/2282",
+        "n" : 1,
+        "p" : true,
+        "w" : "well"
+      },
+      {
+        "d" : "when",
+        "n" : 1,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "when",
+        "n" : 2,
+        "w" : "when",
+        "zh" : "当……时；一……就"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 1,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 2,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "th2/2289",
+        "n" : 3,
+        "w" : "while",
+        "zh" : "而；虽然"
+      },
+      {
+        "d" : "th2/2311",
+        "n" : 1,
+        "w" : "work",
+        "zh" : "运转；起作用"
+      },
+      {
+        "d" : "yet",
+        "n" : 1,
+        "w" : "yet",
+        "zh" : "然而；可是"
+      }
+    ]
+  }
+}
