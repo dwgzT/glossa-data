@@ -3,13 +3,13 @@
   <channel>
     <title>Glossa</title>
     <item>
-      <title>Glossa 1.7</title>
-      <pubDate>Sat, 12 Dec 2026 03:37:35 +0000</pubDate>
-      <sparkle:version>1.7</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <title>Glossa 1.7.1</title>
+      <pubDate>Sat, 12 Dec 2026 04:17:24 +0000</pubDate>
+      <sparkle:version>1.7.1</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>按需生成词条：选中词库里没有的词，右键「生成词条」（需 glossa-data 写权限），自动写释义、画插画、录读音，确认后上传，其他电脑自动同步；文件菜单「刷新词条」立即获取新词条；设置里加入 ElevenLabs；修复更新后 Codex 显示未登录</description>
-      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.7/Glossa-1.7.zip" type="application/octet-stream" sparkle:edSignature="lpNHvA0ogCYeagUzw3UuUQLpIg/kATubcWJnu9Wv//rDEEDQ+LIAXsP/OwK0gNTKmYLYRY/eRcBUIJ00Sq6CCw==" length="11036405" />
+      <description>不能生成注释的电脑不再显示工具条的生成按钮；生成注释要求 GitHub 令牌对 glossa-data 有写权限；导出带注释的文本去掉「词汇」「词组」标题，文末不留空行</description>
+      <enclosure url="https://github.com/dwgzT/glossa-data/releases/download/v1.7.1/Glossa-1.7.1.zip" type="application/octet-stream" sparkle:edSignature="h16lzBwXQF5OGBsl+RFTzsoAt0+Rjas/ibKoBZSvI6DG5UQ8v2xSEgaItmbI25bpZwRHvX3M2Y/PdjhnMD97AQ==" length="11038260" />
     </item>
   </channel>
 </rss>
