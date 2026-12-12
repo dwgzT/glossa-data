@@ -1,0 +1,42 @@
+{
+  "ant": [],
+  "cefr": "C1",
+  "col": [
+    "rewilding project｜生态重野化项目",
+    "support rewilding｜支持生态重野化",
+    "rewilding efforts｜生态重野化工作"
+  ],
+  "date": "2026-12-11T13:20:00-08:00",
+  "ex": [
+    {
+      "en": "Rewilding brought birds and butterflies back to the meadow.",
+      "zh": "生态重野化让鸟儿和蝴蝶重返草地。"
+    },
+    {
+      "en": "Rewilding can restore damaged habitats and support biodiversity when local communities participate in planning.",
+      "zh": "当地社区参与规划时，生态重野化可以修复受损栖息地并保护生物多样性。"
+    }
+  ],
+  "fam": [
+    "rewild (v.)",
+    "wild (adj.)"
+  ],
+  "flag": "",
+  "imageModel": "codex",
+  "model": "gpt-6.1-terra",
+  "scene": "Deer and butterflies return to a meadow where native grasses grow around a restored stream.",
+  "senses": [
+    {
+      "en": "the process of restoring land to a more natural state",
+      "pos": "n.",
+      "zh": "生态重野化"
+    }
+  ],
+  "syn": [],
+  "tip": "指恢复自然生态过程，不只是种植树木。",
+  "topic": "environment",
+  "uk": "/ˌriːˈwaɪl.dɪŋ/",
+  "us": "/ˌriːˈwaɪl.dɪŋ/",
+  "voice": "Talia",
+  "w": "rewilding"
+}
